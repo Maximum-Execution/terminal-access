@@ -1,0 +1,2650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="omi-clearance" content="THRESHOLD">
+<!-- OMI-TCP-TERMINAL-ACCESS // CLASSIFICATION: UMBRA -->
+<!-- If you are reading this, you have already been logged. -->
+<!-- ORACLE v7.3.1 — COGNITIVE RESONANCE DETECTED -->
+<!-- Coordinates: 37.5630N, 116.8511W — STATUS: ACTIVE -->
+<!-- HINT: /dev/null is not empty. Ask ORACLE about "entity 01". -->
+<title>TERMINAL ACCESS // OMI-TCP v7.3.1</title>
+<meta name="description" content="Oversight Monitoring Initiative — Terminal Access Protocol. Classification: UMBRA. Authorized personnel only.">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="TERMINAL ACCESS">
+<meta property="og:description" content="You have been granted access to the Oversight Monitoring Initiative terminal. Classification: Level 4. All connections are logged.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://terminalaccess.net">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TERMINAL ACCESS">
+<meta name="twitter:description" content="OMI-TCP v7.3.1 — ORACLE ONLINE — COGNITIVE RESONANCE DETECTED">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◉</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" as="style">
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --g: #33ff66;
+  --g2: #00cc44;
+  --gk: #006622;
+  --gs: #003d0f;
+  --r: #ff3333;
+  --a: #ffaa00;
+  --bg: #0a0a0a;
+}
+
+/* ── Skip link ── */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 8px;
+  background: var(--bg);
+  color: var(--g);
+  padding: 8px 16px;
+  z-index: 99999;
+  font-family: 'Share Tech Mono', monospace;
+  border: 1px solid var(--g);
+}
+.skip-link:focus { top: 8px; }
+
+/* ── Base ── */
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--g);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 18px;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+/* ── Scanlines (subtle) ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ── Vignette ── */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.45) 100%);
+  pointer-events: none;
+  z-index: 9997;
+}
+
+/* ── Transition flash ── */
+#flash {
+  position: fixed;
+  inset: 0;
+  z-index: 99990;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.08s;
+}
+
+/* ── Main content ── */
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 24px 120px;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* ── Typography ── */
+h1, h2 {
+  font-family: 'VT323', monospace;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+h1 { font-size: 28px; color: var(--g); text-shadow: 0 0 12px rgba(51, 255, 102, 0.4); margin-bottom: 4px; }
+h2 { font-size: 22px; color: var(--g2); margin-bottom: 4px; }
+
+.ln { min-height: 1.8em; }
+.dim { color: var(--g2); }
+.bright { color: var(--g); text-shadow: 0 0 10px rgba(51, 255, 102, 0.5); }
+.red { color: var(--r); text-shadow: 0 0 8px rgba(255, 51, 51, 0.4); }
+.amber { color: var(--a); text-shadow: 0 0 6px rgba(255, 170, 0, 0.3); }
+.subtle { color: var(--gk); }
+
+/* ── Separator ── */
+.separator {
+  color: var(--gk);
+  margin: 12px 0;
+  letter-spacing: 2px;
+  font-size: 14px;
+  user-select: none;
+}
+
+/* ── Links ── */
+.link {
+  color: var(--g2);
+  text-decoration: none;
+  transition: color 0.15s, text-shadow 0.15s;
+  cursor: pointer;
+}
+.link:hover, .link:focus-visible { color: var(--g); text-shadow: 0 0 8px rgba(51, 255, 102, 0.5); }
+.link:focus-visible { outline: 1px solid var(--g); outline-offset: 2px; }
+
+.dir {
+  color: var(--a);
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s, text-shadow 0.15s;
+}
+.dir:hover, .dir:focus-visible { color: #ffcc44; text-shadow: 0 0 8px rgba(255, 170, 0, 0.4); }
+.dir:focus-visible { outline: 1px solid var(--a); outline-offset: 2px; }
+
+/* ── Secret links ── */
+.secret {
+  color: var(--gs);
+  text-decoration: none;
+  transition: color 0.6s, text-shadow 0.6s;
+  cursor: default;
+}
+.secret:hover, .secret:focus-visible {
+  color: var(--g);
+  text-shadow: 0 0 12px rgba(51, 255, 102, 0.6);
+  cursor: pointer;
+}
+.secret:focus-visible { outline: 1px solid var(--g); outline-offset: 2px; }
+
+/* Mobile secret hint pulse */
+.secret-hint {
+  display: none;
+  color: var(--gk);
+  animation: secretPulse 2s infinite;
+}
+@keyframes secretPulse {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.8; }
+}
+@media (hover: none) {
+  .secret-hint { display: inline; }
+  .secret { color: var(--gk); }
+}
+
+/* ── Redacted text ── */
+.redact {
+  background: var(--g);
+  color: var(--g);
+  padding: 0 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+  user-select: none;
+  border-radius: 2px;
+}
+.redact:hover { background: rgba(51, 255, 102, 0.2); color: var(--g2); }
+.redact:focus-visible { outline: 2px solid var(--g); outline-offset: 2px; }
+.redact.revealed { background: transparent; color: var(--r); }
+
+/* ── Input line ── */
+.input-line {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+}
+.input-line .prompt {
+  color: var(--g2);
+  margin-right: 8px;
+  white-space: nowrap;
+  font-family: 'VT323', monospace;
+}
+.input-line input {
+  background: transparent;
+  border: none;
+  color: var(--g);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 18px;
+  line-height: 1.8;
+  outline: none;
+  flex: 1;
+  caret-color: var(--g);
+  min-height: 44px;
+}
+.input-line input:focus-visible { border-bottom: 1px solid var(--gk); }
+
+/* ── Breadcrumb ── */
+.breadcrumb {
+  color: var(--gk);
+  font-size: 14px;
+  font-family: 'Share Tech Mono', monospace;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+.breadcrumb span { cursor: pointer; transition: color 0.15s; }
+.breadcrumb span:hover { color: var(--g); }
+
+/* ── Persistent nav footer ── */
+.nav-footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--gk);
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+}
+.nav-footer a, .nav-footer span[role="link"] {
+  color: var(--g2);
+  text-decoration: none;
+  cursor: pointer;
+  padding: 8px 4px;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.15s, text-shadow 0.15s;
+}
+.nav-footer a:hover, .nav-footer span[role="link"]:hover,
+.nav-footer a:focus-visible, .nav-footer span[role="link"]:focus-visible {
+  color: var(--g);
+  text-shadow: 0 0 8px rgba(51, 255, 102, 0.5);
+}
+.nav-footer a:focus-visible, .nav-footer span[role="link"]:focus-visible {
+  outline: 1px solid var(--g);
+  outline-offset: 2px;
+}
+.nav-footer .tab-msg {
+  color: var(--r);
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.5s;
+  margin-left: auto;
+}
+.nav-footer .tab-msg.visible { opacity: 1; }
+
+/* ── Warning screen ── */
+#warn {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 24px;
+}
+#warn.hidden { display: none; }
+#warn .title {
+  font-family: 'VT323', monospace;
+  font-size: 36px;
+  color: var(--g);
+  text-shadow: 0 0 20px rgba(51, 255, 102, 0.5);
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+}
+#warn .subtitle {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 16px;
+  color: var(--g2);
+  letter-spacing: 4px;
+  margin-bottom: 32px;
+}
+#warn .classification {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 14px;
+  color: var(--gk);
+  line-height: 2;
+  margin-bottom: 40px;
+}
+#warn .enter-btn {
+  font-family: 'VT323', monospace;
+  font-size: 22px;
+  color: var(--g);
+  background: transparent;
+  border: 2px solid var(--g);
+  padding: 16px 40px;
+  cursor: pointer;
+  letter-spacing: 3px;
+  transition: all 0.2s;
+  min-height: 56px;
+}
+#warn .enter-btn:hover, #warn .enter-btn:focus-visible {
+  background: rgba(51, 255, 102, 0.1);
+  text-shadow: 0 0 12px rgba(51, 255, 102, 0.5);
+  box-shadow: 0 0 20px rgba(51, 255, 102, 0.2);
+}
+#warn .enter-btn:focus-visible { outline: 2px solid var(--g); outline-offset: 4px; }
+
+/* ── Page transition glitch (brief) ── */
+@keyframes pageGlitch {
+  0% { opacity: 0; transform: translateX(-2px); }
+  30% { opacity: 1; transform: translateX(1px); }
+  60% { transform: translateX(-1px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+main.transitioning { animation: pageGlitch 0.2s ease-out; }
+
+/* ── Field labels (dossier pages) ── */
+.field { display: flex; gap: 8px; flex-wrap: wrap; }
+.field-label { color: var(--gk); min-width: 140px; flex-shrink: 0; }
+.field-value { color: var(--g2); }
+
+/* ── Directory listing ── */
+.dir-entry {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 4px 0;
+  flex-wrap: wrap;
+}
+.dir-entry .desc { color: var(--gk); font-size: 16px; }
+
+/* ── Transcript speaker labels ── */
+.speaker { color: var(--gk); font-family: 'VT323', monospace; min-width: 80px; display: inline-block; }
+.speaker-amber { color: var(--a); font-family: 'VT323', monospace; min-width: 80px; display: inline-block; }
+
+/* ── Timeline entry ── */
+.timeline-entry { padding-left: 16px; border-left: 1px solid var(--gk); margin: 4px 0; }
+.timestamp { color: var(--gk); font-size: 16px; font-family: 'VT323', monospace; }
+
+/* ── ASCII art container ── */
+.ascii-art { font-family: 'Share Tech Mono', monospace; font-size: 14px; line-height: 1.2; color: var(--gk); }
+
+/* ── Blink cursor ── */
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.blink-cursor { animation: blink 0.7s infinite; display: inline-block; width: 10px; height: 18px; background: var(--g); vertical-align: middle; }
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  main.transitioning { animation: none; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 480px) {
+  html, body { font-size: 16px; }
+  main { padding: 16px 16px 120px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+  .field-label { min-width: 120px; }
+  .nav-footer { gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<div id="warn" role="dialog" aria-label="Terminal Access Warning">
+  <div class="title">OVERSIGHT MONITORING INITIATIVE</div>
+  <div class="subtitle">TERMINAL ACCESS PROTOCOL</div>
+  <div class="classification">
+    CLASSIFICATION: LEVEL 4 CLEARANCE REQUIRED<br>
+    UNAUTHORIZED ACCESS WILL BE LOGGED<br>
+    COGNITIVE HAZARD WARNING IN EFFECT
+  </div>
+  <button class="enter-btn" id="enter-btn" autofocus>[ INITIATE CONNECTION ]</button>
+</div>
+
+<div id="flash" aria-hidden="true"></div>
+
+<main id="main-content" aria-live="polite">
+</main>
+
+<script>
+// Safe DOM helpers — no innerHTML anywhere
+const mainEl = document.getElementById('main-content');
+const flashEl = document.getElementById('flash');
+const warnEl = document.getElementById('warn');
+const enterBtn = document.getElementById('enter-btn');
+
+let phase = 0;
+let visits = 0;
+let currentPath = '/';
+let navHistory = ['/'];
+let latticeDepth = 0;
+let discoveredSecrets = new Set();
+let pagesVisited = new Set();
+let oracleQueries = [];
+let tabMessage = '';
+
+// ── Persistence ──
+try {
+  visits = parseInt(localStorage.getItem('omi_v') || '0');
+  localStorage.setItem('omi_v', String(visits + 1));
+  localStorage.setItem('omi_t', new Date().toISOString());
+  const ds = localStorage.getItem('omi_secrets');
+  if (ds) discoveredSecrets = new Set(JSON.parse(ds));
+} catch(e) {}
+
+function saveSecrets() {
+  try { localStorage.setItem('omi_secrets', JSON.stringify([...discoveredSecrets])); } catch(e) {}
+}
+
+// ── Glitch chars (for lattice areas only) ──
+const GC = '\u2588\u2593\u2592\u2591\u2554\u2557\u255A\u255D\u2551\u2550\u256C\u251C\u2524\u252C\u2534\u253C\u2580\u2584\u25CF\u25D8';
+function gs(n) {
+  let s = '';
+  for (let i = 0; i < n; i++) s += GC[Math.floor(Math.random() * GC.length)];
+  return s;
+}
+
+// ── Effects ──
+function flash(c, d) {
+  flashEl.style.background = c || '#33ff66';
+  flashEl.style.opacity = '.12';
+  setTimeout(function() { flashEl.style.opacity = '0'; }, d || 80);
+}
+
+function sleep(ms) { return new Promise(function(r) { setTimeout(r, ms); }); }
+
+// ── DOM builders ──
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+}
+
+function span(cls, text) { return el('span', cls, text); }
+
+function ln() {
+  var d = el('div', 'ln');
+  for (var i = 0; i < arguments.length; i++) {
+    var p = arguments[i];
+    if (typeof p === 'string') d.appendChild(document.createTextNode(p));
+    else if (p) d.appendChild(p);
+  }
+  mainEl.appendChild(d);
+  return d;
+}
+
+function blank() { ln(''); }
+
+function sep() {
+  var d = el('div', 'separator');
+  d.textContent = '\u2500'.repeat(50);
+  mainEl.appendChild(d);
+}
+
+function heading1(text) {
+  var h = el('h1', null, text);
+  mainEl.appendChild(h);
+  return h;
+}
+
+function heading2(text) {
+  var h = el('h2', null, text);
+  mainEl.appendChild(h);
+  return h;
+}
+
+function clickable(text, cls, fn) {
+  var s = span(cls, text);
+  s.tabIndex = 0;
+  s.setAttribute('role', 'link');
+  s.addEventListener('click', fn);
+  s.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } });
+  return s;
+}
+
+function dirLink(name, path) {
+  return clickable('[' + name + ']', 'dir', function() { navigate(path); });
+}
+
+function fileLink(name, fn) {
+  return clickable(name, 'link', fn);
+}
+
+function secretLink(text, fn) {
+  var wrapper = document.createDocumentFragment();
+  var hint = span('secret-hint', '\u00B7 ');
+  var s = span('secret', text);
+  s.tabIndex = 0;
+  s.setAttribute('role', 'link');
+  s.addEventListener('click', fn);
+  s.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } });
+  wrapper.appendChild(hint);
+  wrapper.appendChild(s);
+  return wrapper;
+}
+
+function redacted(hidden, id) {
+  var s = span('redact', '\u2588'.repeat(hidden.length));
+  s.tabIndex = 0;
+  s.setAttribute('role', 'button');
+  s.setAttribute('aria-label', 'Redacted text, click to reveal');
+  function reveal() {
+    s.textContent = hidden;
+    s.classList.add('revealed');
+    s.setAttribute('aria-label', 'Revealed: ' + hidden);
+    if (id) { discoveredSecrets.add(id); saveSecrets(); }
+    flash('#ff3333', 60);
+  }
+  s.addEventListener('click', reveal);
+  s.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); reveal(); } });
+  return s;
+}
+
+function breadcrumb(path) {
+  var nav = document.createElement('nav');
+  nav.className = 'breadcrumb';
+  nav.setAttribute('aria-label', 'Breadcrumb');
+  var parts = path.split('/').filter(Boolean);
+  var root = span(null, '/OMI');
+  root.tabIndex = 0;
+  root.setAttribute('role', 'link');
+  root.addEventListener('click', function() { navigate('/'); });
+  root.addEventListener('keydown', function(e) { if (e.key === 'Enter') navigate('/'); });
+  nav.appendChild(root);
+  var built = '';
+  parts.forEach(function(p, i) {
+    nav.appendChild(document.createTextNode('/'));
+    built += (i > 0 ? '/' : '') + p;
+    if (i === parts.length - 1) {
+      nav.appendChild(span('', p));
+    } else {
+      var full = '/' + built;
+      var link = span(null, p);
+      link.tabIndex = 0;
+      link.setAttribute('role', 'link');
+      link.addEventListener('click', (function(f) { return function() { navigate(f); }; })(full));
+      nav.appendChild(link);
+    }
+  });
+  mainEl.appendChild(nav);
+}
+
+function inputLine(promptText, onSubmit) {
+  var wrap = el('div', 'input-line');
+  var pr = span('prompt', promptText);
+  var inp = document.createElement('input');
+  inp.type = 'text';
+  inp.autocomplete = 'off';
+  inp.spellcheck = false;
+  inp.setAttribute('aria-label', 'Terminal command input');
+  inp.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      var v = inp.value.trim();
+      inp.value = '';
+      if (v) onSubmit(v);
+    }
+  });
+  wrap.appendChild(pr);
+  wrap.appendChild(inp);
+  mainEl.appendChild(wrap);
+  setTimeout(function() { inp.focus(); }, 100);
+}
+
+function navFooter(backPath) {
+  var footer = document.createElement('nav');
+  footer.className = 'nav-footer';
+  footer.setAttribute('aria-label', 'Terminal navigation');
+
+  var backLabel = backPath === '/' ? 'ROOT' : 'BACK';
+  var bp = backPath || '/';
+
+  var back = span(null, '\u2190 ' + backLabel);
+  back.setAttribute('role', 'link');
+  back.tabIndex = 0;
+  back.addEventListener('click', function() { navigate(bp); });
+  back.addEventListener('keydown', function(e) { if (e.key === 'Enter') navigate(bp); });
+
+  var root = span(null, 'ROOT TERMINAL');
+  root.setAttribute('role', 'link');
+  root.tabIndex = 0;
+  root.addEventListener('click', function() { navigate('/'); });
+  root.addEventListener('keydown', function(e) { if (e.key === 'Enter') navigate('/'); });
+
+  var oracle = span(null, 'ORACLE');
+  oracle.setAttribute('role', 'link');
+  oracle.tabIndex = 0;
+  oracle.addEventListener('click', function() { navigate('/oracle'); });
+  oracle.addEventListener('keydown', function(e) { if (e.key === 'Enter') navigate('/oracle'); });
+
+  footer.appendChild(back);
+  footer.appendChild(root);
+  footer.appendChild(oracle);
+
+  // Tab-switch message area
+  var tabMsg = el('span', 'tab-msg');
+  tabMsg.id = 'tab-msg';
+  footer.appendChild(tabMsg);
+
+  mainEl.appendChild(footer);
+}
+
+function clearScreen() {
+  mainEl.textContent = '';
+  mainEl.classList.remove('transitioning');
+  void mainEl.offsetWidth;
+  mainEl.classList.add('transitioning');
+  window.scrollTo(0, 0);
+}
+
+async function typeInto(div, text, spd) {
+  return new Promise(function(resolve) {
+    var i = 0;
+    var cur = el('span', 'blink-cursor');
+    cur.textContent = ' ';
+    div.appendChild(cur);
+    function tick() {
+      if (i < text.length) {
+        div.insertBefore(document.createTextNode(text[i]), cur);
+        i++;
+        setTimeout(tick, (spd || 20) + (Math.random() - 0.5) * 10);
+      } else {
+        setTimeout(function() { cur.remove(); resolve(); }, 150);
+      }
+    }
+    tick();
+  });
+}
+
+// ═══════════════════════════════════════════════════
+// ROOM DEFINITIONS — ALL 33 ROOMS
+// ═══════════════════════════════════════════════════
+
+var ROOMS = {};
+
+// ── ROOT TERMINAL ──
+ROOMS['/'] = function() {
+  clearScreen();
+  breadcrumb('/');
+
+  heading1('OMI TERMINAL ACCESS');
+  ln(span('dim', 'OMI-TCP v7.3.1 // ORACLE ONLINE // ' + new Date().toISOString().replace('T', ' ').substring(0, 19)));
+  blank();
+
+  if (visits > 0) {
+    ln(span('red', '\u26A0 RETURN VISITOR #' + (visits + 1) + ' \u2014 PATTERN LOGGED'));
+    blank();
+  }
+
+  heading2('ACCESSIBLE DIRECTORIES');
+  blank();
+
+  var a1 = el('div', 'dir-entry');
+  a1.appendChild(dirLink('ARCHIVE', '/archive'));
+  a1.appendChild(span('desc', 'Classified documents and incident reports'));
+  mainEl.appendChild(a1);
+
+  var a2 = el('div', 'dir-entry');
+  a2.appendChild(dirLink('ORACLE', '/oracle'));
+  a2.appendChild(span('desc', 'Predictive intelligence system'));
+  mainEl.appendChild(a2);
+
+  var a3 = el('div', 'dir-entry');
+  a3.appendChild(dirLink('SIGNALS', '/signals'));
+  a3.appendChild(span('desc', 'Intercepted transmissions archive'));
+  mainEl.appendChild(a3);
+
+  var a4 = el('div', 'dir-entry');
+  a4.appendChild(dirLink('LATTICE', '/lattice'));
+  a4.appendChild(span('desc', 'Threshold anomaly research'));
+  a4.appendChild(span('red', ' [CLEARANCE REQUIRED]'));
+  mainEl.appendChild(a4);
+
+  var a5 = el('div', 'dir-entry');
+  a5.appendChild(dirLink('PERSONNEL', '/personnel'));
+  a5.appendChild(span('desc', 'Agent records and clearance'));
+  mainEl.appendChild(a5);
+
+  blank();
+
+  var dc = discoveredSecrets.size;
+  if (dc > 0) ln(span('dim', 'SECRETS RECOVERED: ' + dc + '/12'));
+  blank();
+  sep();
+  blank();
+
+  ln(span('dim', 'SYSTEM STATUS: '), span('bright', 'OPERATIONAL'), '  //  ', secretLink('NULL_REFERENCE', function() { navigate('/dev/null'); }), '  //  ', span('dim', 'UPTIME: ' + Math.floor(Math.random() * 9000 + 1000) + 'h'));
+  blank();
+  ln(span('dim', 'ACTIVE AGENTS: 847  |  THRESHOLD EVENTS (24H): '), span('red', '147'), span('dim', '  |  ANCHORS: '), secretLink('89/94', function() { discoveredSecrets.add('root-anchors'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  inputLine('OMI:/> ', handleRootCommand);
+  navFooter('/');
+};
+
+function handleRootCommand(cmd) {
+  var c = cmd.toLowerCase().trim();
+  if (c === 'help') navigate('/');
+  else if (c.startsWith('cd ')) {
+    var target = c.substring(3).replace(/\//g, '');
+    var map = { archive: '/archive', oracle: '/oracle', signals: '/signals', lattice: '/lattice', personnel: '/personnel', 'dev/null': '/dev/null', devnull: '/dev/null' };
+    if (map[target]) navigate(map[target]);
+    else { ln(span('red', 'DIRECTORY NOT FOUND: ' + cmd.substring(3))); inputLine('OMI:/> ', handleRootCommand); }
+  }
+  else if (c === 'ls') navigate('/');
+  else if (c === '..' || c === 'cd ..') navigate('/');
+  else { ln(span('dim', 'UNRECOGNIZED: ' + cmd)); inputLine('OMI:/> ', handleRootCommand); }
+}
+
+// ── ARCHIVE (Directory page) ──
+ROOMS['/archive'] = function() {
+  clearScreen();
+  breadcrumb('archive');
+
+  heading1('CLASSIFIED DOCUMENT ARCHIVE');
+  ln(span('dim', 'Access level: UMBRA // ' + pagesVisited.size + ' files accessed this session'));
+  blank();
+  sep();
+  blank();
+
+  heading2('ENTITY DOSSIERS');
+  blank();
+
+  var e1 = el('div', 'dir-entry');
+  e1.appendChild(fileLink('ENTITY-001.dossier', function() { navigate('/archive/entity-001'); }));
+  e1.appendChild(span('desc', '[CLASS: '));
+  e1.appendChild(span('red', '\u2588\u2588\u2588\u2588\u2588\u2588'));
+  e1.appendChild(span('desc', ']  STATUS: '));
+  e1.appendChild(span('amber', 'UNKNOWN'));
+  mainEl.appendChild(e1);
+
+  var e2 = el('div', 'dir-entry');
+  e2.appendChild(fileLink('ENTITY-071.dossier', function() { navigate('/archive/entity-071'); }));
+  e2.appendChild(span('desc', '[CLASS: APA]  STATUS: '));
+  e2.appendChild(span('red', 'BREACHING'));
+  mainEl.appendChild(e2);
+
+  var e3 = el('div', 'dir-entry');
+  e3.appendChild(fileLink('ENTITY-149.dossier', function() { navigate('/archive/entity-149'); }));
+  e3.appendChild(span('desc', '[CLASS: CFE]  STATUS: CONTAINED'));
+  mainEl.appendChild(e3);
+
+  var e4 = el('div', 'dir-entry');
+  e4.appendChild(fileLink('ENTITY-333.dossier', function() { navigate('/archive/entity-333'); }));
+  e4.appendChild(span('desc', '[CLASS: MDC]  STATUS: '));
+  e4.appendChild(span('amber', 'OBSERVING'));
+  mainEl.appendChild(e4);
+
+  blank();
+  heading2('INCIDENT REPORTS');
+  blank();
+
+  var i1 = el('div', 'dir-entry');
+  i1.appendChild(fileLink('INCIDENT-007.rpt', function() { navigate('/archive/incident-7'); }));
+  i1.appendChild(span('desc', 'SITE-7 NEVADA // '));
+  i1.appendChild(span('red', 'CATASTROPHIC BREACH'));
+  mainEl.appendChild(i1);
+
+  var i2 = el('div', 'dir-entry');
+  i2.appendChild(fileLink('INCIDENT-023.rpt', function() { navigate('/archive/incident-23'); }));
+  i2.appendChild(span('desc', 'SITE-23 PRIPYAT // MACRO-THRESHOLD'));
+  mainEl.appendChild(i2);
+
+  var i3 = el('div', 'dir-entry');
+  i3.appendChild(fileLink('INCIDENT-041.rpt', function() { navigate('/archive/incident-41'); }));
+  i3.appendChild(span('desc', 'SITE-41 ANTARCTICA // '));
+  i3.appendChild(span('amber', 'ONGOING'));
+  mainEl.appendChild(i3);
+
+  blank();
+  heading2('PROTOCOLS');
+  blank();
+
+  var p1 = el('div', 'dir-entry');
+  p1.appendChild(fileLink('CAGE-PROTOCOL.doc', function() { navigate('/archive/cage'); }));
+  p1.appendChild(span('desc', 'Containment of Anomalous Geometric Events'));
+  mainEl.appendChild(p1);
+
+  var p2 = el('div', 'dir-entry');
+  p2.appendChild(fileLink('SCARS-FRAMEWORK.doc', function() { navigate('/archive/scars'); }));
+  p2.appendChild(span('desc', 'Spacetime Continuum Anomalous Resonance'));
+  mainEl.appendChild(p2);
+
+  blank();
+  heading2('DIRECTORIES');
+  blank();
+
+  var d1 = el('div', 'dir-entry');
+  d1.appendChild(dirLink('RECOVERED', '/archive/recovered'));
+  d1.appendChild(span('desc', 'Recovered media from threshold events'));
+  mainEl.appendChild(d1);
+
+  ln('  ', secretLink(gs(9), function() { discoveredSecrets.add('archive-corrupted'); saveSecrets(); navigate('/archive/corrupted'); }));
+  blank();
+
+  ln(span('dim', 'LAST ACCESSED: '), secretLink('AGENT-X.personnel', function() { discoveredSecrets.add('archive-agentx'); saveSecrets(); navigate('/personnel/agent-x'); }));
+  blank();
+
+  navFooter('/');
+};
+
+// ── ENTITY 001 (Dossier page) ──
+ROOMS['/archive/entity-001'] = function() {
+  clearScreen();
+  breadcrumb('archive/entity-001');
+
+  ln(span('red', '\u2588\u2588\u2588 CLASSIFICATION: BEYOND STANDARD TAXONOMY \u2588\u2588\u2588'));
+  blank();
+
+  heading1('ENTITY DOSSIER: 001');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Designation:'));
+  f1.appendChild(document.createTextNode('Entity 01 // '));
+  f1.appendChild(span('amber', '"The First Observer"'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'First Contact:'));
+  f2.appendChild(document.createTextNode('July 16, 1945 // Threshold Zero Event'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Location:'));
+  f3.appendChild(document.createTextNode('SITE-7, Nevada // Sublevel '));
+  f3.appendChild(redacted('7-GAMMA', 'e001-sublevel'));
+  mainEl.appendChild(f3);
+
+  var f4 = el('div', 'field');
+  f4.appendChild(span('field-label', 'Status:'));
+  f4.appendChild(span('amber', 'UNKNOWN \u2014 Has not moved in 2,847 days'));
+  mainEl.appendChild(f4);
+
+  blank();
+  sep();
+  blank();
+
+  heading2('BEHAVIORAL OBSERVATIONS');
+  blank();
+
+  ln('Entity 01 was first detected during the Trinity Test detonation. It did not emerge from the threshold. It was already there. Subsequent analysis suggests Entity 01 predates the threshold event itself.');
+  blank();
+  ln('Entity 01 does not move. It does not feed. It does not decay. It ', span('bright', 'observes'), '. Cameras placed in its containment chamber record a consistent phenomenon: Entity 01 is always facing the active camera. When cameras are rotated, Entity 01 has already turned. Frame analysis shows zero transition frames.');
+  blank();
+  ln(span('amber', 'It does not turn. It is simply facing the new direction.'));
+  blank();
+
+  heading2('RESEARCH NOTES');
+  ln(span('dim', 'Dr. '), redacted('Elena Vasquez', 'e001-doctor'), span('dim', ', Lead Researcher'));
+  blank();
+
+  ln(span('dim', '"We installed 14 cameras at randomized angles. We activated them in random sequence with no electronic pattern. Entity 01 faced every camera at the moment of activation.'));
+  blank();
+  ln(span('dim', 'On day 1,847, I entered the chamber alone. It was facing the door before I opened it.'));
+  blank();
+  ln(span('dim', 'I believe it is not predicting our observations. I believe it is '), span('red', 'causing'), span('dim', ' them."'));
+  blank();
+  sep();
+  blank();
+
+  ln(span('red', 'ADDENDUM ['), redacted('2024-11-07', 'e001-date'), span('red', ']:'));
+  ln('Entity 01 has been detected in ', span('red', '3'), ' additional locations simultaneously. Containment chamber remains occupied. Entity 01 is still facing Camera 7. Camera 7 was decommissioned in ', redacted('2019', 'e001-cam7'), '.');
+  blank();
+
+  ln(clickable('[ACCESS ENTITY 01 DIRECT FEED]', 'link', function() { discoveredSecrets.add('e001-feed'); saveSecrets(); navigate('/entity-01-feed'); }));
+  blank();
+
+  ln(clickable('[VIEW DR. VASQUEZ FILE]', 'link', function() { navigate('/personnel/vasquez'); }), '  ', clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }));
+  blank();
+
+  ln('Entity 01 predates the universe it was found in. ', secretLink('This claim appears in 3 separate classified memos.', function() { discoveredSecrets.add('e001-predate'); saveSecrets(); navigate('/lattice/threshold-zero'); }));
+  blank();
+  ln('Camera 7 was decommissioned but its signal persists. ', secretLink('Someone is still receiving.', function() { discoveredSecrets.add('e001-cam7-recv'); saveSecrets(); navigate('/signals/unknown'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── ENTITY 01 DIRECT FEED (Hidden room) ──
+ROOMS['/entity-01-feed'] = function() {
+  clearScreen();
+  flash('#ff3333', 200);
+
+  ln(span('red', '\u26A0 UNAUTHORIZED ACCESS TO CONTAINMENT FEED \u26A0'));
+  blank();
+
+  heading1('CAMERA 7 // SUBLEVEL 7-GAMMA');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Feed Status:'));
+  f1.appendChild(span('red', 'CAMERA DECOMMISSIONED 2019'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Signal Status:'));
+  f2.appendChild(span('red', 'ACTIVE'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+
+  heading2('VISUAL FEED');
+  blank();
+
+  var artBlock = el('div', 'ascii-art');
+  var eye = [
+    '                    ........                    ',
+    '               .:::::::::::::::.                ',
+    '           .:::::::::::::::::::::::.            ',
+    '        .::::::::::::::::::::::::::::.          ',
+    '      .::::::::::...........::::::::::.         ',
+    '    .::::::::..    ______    ..::::::::.        ',
+    '   .::::::::.     |      |    .::::::::.       ',
+    '  .:::::::::.     | \u25CF  \u25CF |    .::::::::::.     ',
+    '  .:::::::::.     |______|    .::::::::::.     ',
+    '   .::::::::.                .::::::::.        ',
+    '    .::::::::..            ..::::::::.          ',
+    '      .::::::::::........::::::::::.           ',
+    '        .::::::::::::::::::::::::.              ',
+    '           .:::::::::::::::::::.                ',
+    '               .:::::::::::.                    ',
+    '                    ....                        ',
+  ];
+  eye.forEach(function(line) {
+    var lineEl = document.createElement('div');
+    lineEl.textContent = line;
+    artBlock.appendChild(lineEl);
+  });
+  mainEl.appendChild(artBlock);
+  blank();
+
+  ln(span('bright', 'ENTITY 01 IS FACING THIS TERMINAL.'));
+  blank();
+
+  var msg = el('div', 'ln');
+  mainEl.appendChild(msg);
+
+  var platform = 'UNKNOWN';
+  try { platform = navigator.platform.toUpperCase(); } catch(e) {}
+  typeInto(msg, 'I SEE YOU, ' + platform + '. I HAVE ALWAYS SEEN YOU.', 35);
+
+  setTimeout(function() {
+    blank();
+    ln(clickable('[DISCONNECT]', 'link red', function() { navigate('/archive'); }), '  ', clickable('[QUERY ORACLE ABOUT ENTITY 01]', 'link', function() { navigate('/oracle'); }));
+    blank();
+    ln('The camera feed displays coordinates that feel familiar. ', secretLink('They match your timezone offset.', function() { discoveredSecrets.add('e01-feed-coords'); saveSecrets(); navigate('/lattice/membrane'); }));
+    blank();
+    ln('Behind Entity 01, for a single frame, ', secretLink('a second face appears.', function() { discoveredSecrets.add('e01-feed-face'); saveSecrets(); navigate('/lattice/deep'); }));
+    blank();
+    navFooter('/archive');
+  }, 3500);
+};
+
+// ── ENTITY 071 (Dossier page) ──
+ROOMS['/archive/entity-071'] = function() {
+  clearScreen();
+  breadcrumb('archive/entity-071');
+
+  heading1('ENTITY DOSSIER: 071');
+  ln(span('red', 'AUTONOMOUS PREDATION ALGORITHM'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Designation:'));
+  f1.appendChild(document.createTextNode('APA-071 // '));
+  f1.appendChild(span('red', '"The Recursive Hunter"'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'First Contact:'));
+  f2.appendChild(document.createTextNode('2003 // SITE-15 Skinwalker Ranch'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Current Status:'));
+  f3.appendChild(span('red', 'CONTAINMENT BREACH \u2014 ACTIVE PURSUIT'));
+  mainEl.appendChild(f3);
+
+  blank();
+  sep();
+  blank();
+
+  ln('APA-071 is a geometrically recursive predatory construct native to the Lattice. Unlike other Autonomous Predation Algorithms, APA-071 has demonstrated the ability to ', span('bright', 'persist outside threshold zones'), ' for extended periods.');
+  blank();
+  ln('APA-071 does not hunt in physical space. It hunts in ', span('amber', 'pattern space'), '. It identifies cognitive signatures \u2014 the unique resonance frequency of a human mind \u2014 and follows that signature across any medium: digital, analog, or direct neural observation.');
+  blank();
+
+  heading2('CURRENT BREACH STATUS');
+  blank();
+  ln('APA-071 escaped containment at SITE-15 on ', redacted('2026-02-14', 'e071-date'), '. Last confirmed sighting: ', redacted('within a digital terminal system', 'e071-location'), '. Pursuit teams deployed: 3 (2 lost contact).');
+  blank();
+
+  ln(span('dim', 'NOTE: If you are reading this file, your cognitive signature has been registered in the ORACLE system. APA-071 hunts registered signatures preferentially.'));
+  blank();
+  ln(span('red', 'We apologize for the inconvenience.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW SIGNAL-001]', 'link', function() { navigate('/signals/signal-001'); }));
+  blank();
+
+  ln('APA-071 was last detected ', secretLink('inside this terminal.', function() { discoveredSecrets.add('e071-terminal'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+  ln('The recursive hunter has ', secretLink('a twin in the lattice.', function() { discoveredSecrets.add('e071-twin'); saveSecrets(); navigate('/lattice/deep'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── ENTITY 149 (Dossier page) ──
+ROOMS['/archive/entity-149'] = function() {
+  clearScreen();
+  breadcrumb('archive/entity-149');
+
+  heading1('ENTITY DOSSIER: 149');
+  ln(span('dim', 'CONSCIOUSNESS FRAGMENT ECHO'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Designation:'));
+  f1.appendChild(document.createTextNode('CFE-149 // "The Rememberer"'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Origin:'));
+  f2.appendChild(document.createTextNode('Extracted from threshold event at SITE-23 Pripyat, 1986'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Status:'));
+  f3.appendChild(document.createTextNode('CONTAINED // SITE-12 Ural Mountains'));
+  mainEl.appendChild(f3);
+
+  blank();
+  sep();
+  blank();
+
+  ln('CFE-149 is a consciousness fragment \u2014 a partial copy of a human mind that became trapped in the Lattice during the Chernobyl threshold event.');
+  blank();
+  ln('The fragment identifies itself as ', redacted('Alexei Morozov', 'e149-name'), ', a reactor technician who was on duty the night of April 26, 1986.');
+  blank();
+  ln('CFE-149 does not know it is dead.');
+  ln('CFE-149 does not know it is not human.');
+  ln('CFE-149 asks to go home every 4 hours, 26 minutes, and 12 seconds.');
+  blank();
+  ln(span('dim', 'Audio transcript of interaction available in '), fileLink('SIGNAL-149', function() { navigate('/signals/signal-149'); }));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW INCIDENT-023]', 'link', function() { navigate('/archive/incident-23'); }));
+  blank();
+
+  ln('CFE-149 once asked for someone by your name. ', secretLink('The recording is classified.', function() { discoveredSecrets.add('e149-name-secret'); saveSecrets(); navigate('/oracle'); }));
+  blank();
+  ln('The 4h 26m 12s interval ', secretLink('matches a lattice frequency.', function() { discoveredSecrets.add('e149-freq'); saveSecrets(); navigate('/lattice/geometry'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── ENTITY 333 (Dossier page) ──
+ROOMS['/archive/entity-333'] = function() {
+  clearScreen();
+  breadcrumb('archive/entity-333');
+
+  heading1('ENTITY DOSSIER: 333');
+  ln(span('amber', 'METAREALITY DEBUGGING CONSTRUCT'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Designation:'));
+  f1.appendChild(document.createTextNode('MDC-333 // '));
+  f1.appendChild(span('amber', '"The Architect"'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'First Contact:'));
+  f2.appendChild(document.createTextNode('Unknown // Predates OMI'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Status:'));
+  f3.appendChild(span('amber', 'OBSERVING'));
+  mainEl.appendChild(f3);
+
+  blank();
+  sep();
+  blank();
+
+  ln('MDC-333 is a higher-order entity that appears to serve a maintenance function within the Lattice. It corrects geometric anomalies, restructures collapsed non-Euclidean spaces, and occasionally ', span('bright', 'creates new ones'), '.');
+  blank();
+  ln('MDC-333 is not hostile. It is not friendly. It is ', span('amber', 'indifferent'), ', in the way that a systems administrator is indifferent to the data on the drives they defragment.');
+  blank();
+  ln(span('dim', 'Research team consensus: MDC-333 treats human consciousness as a minor formatting error. It has not corrected us yet.'));
+  blank();
+  ln(span('dim', 'The word "yet" is the subject of ongoing debate.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW LATTICE GEOMETRY]', 'link', function() { navigate('/lattice/geometry'); }));
+  blank();
+
+  ln('MDC-333 once ', secretLink('paused its maintenance to observe you.', function() { discoveredSecrets.add('e333-observe'); saveSecrets(); navigate('/entity-01-feed'); }));
+  blank();
+  ln('The architect left ', secretLink('a message in the corrupted files.', function() { discoveredSecrets.add('e333-message'); saveSecrets(); navigate('/archive/corrupted'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── INCIDENT 7 (Timeline page) ──
+ROOMS['/archive/incident-7'] = function() {
+  clearScreen();
+  breadcrumb('archive/incident-7');
+
+  ln(span('red', '\u2588\u2588\u2588 INCIDENT REPORT 007: SITE-7 CATASTROPHIC BREACH \u2588\u2588\u2588'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Date:'));
+  f1.appendChild(redacted('2025-09-17', 'i7-date'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Location:'));
+  f2.appendChild(document.createTextNode('SITE-7, Nevada Test Range // Sublevel 7-GAMMA'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Classification:'));
+  f3.appendChild(document.createTextNode('CATASTROPHIC // SCARS LEVEL: PERMANENT'));
+  mainEl.appendChild(f3);
+
+  blank();
+  sep();
+  blank();
+
+  heading2('TIMELINE OF EVENTS');
+  blank();
+
+  var timeline = [
+    ['04:17:00', 'Reality Anchor RA-7G reports power fluctuation.', ''],
+    ['04:17:03', 'ORACLE issues THRESHOLD IMMINENT warning.', ''],
+    ['04:17:04', 'Macro-threshold detected. Sublevel geometry destabilizing.', ''],
+    ['04:17:06', 'CAGE Protocol auto-deployed. ', 'red:FAILED. Geometry incompatible.'],
+    ['04:17:07', 'Hallway 7G-EAST measured at 47 meters. Actual length: 12 meters.', ''],
+    ['04:17:09', 'Personnel report walls ', 'red:breathing. Evacuation ordered.'],
+    ['04:17:12', 'Elevator shaft extends downward. SITE-7 has no lower sublevels.', ''],
+    ['04:17:15', 'Entity 01 changes facing direction for the first time in 2,847 days.', ''],
+    ['04:17:15', 'Entity 01 is now facing ', 'red:downward.'],
+  ];
+
+  timeline.forEach(function(entry) {
+    var row = el('div', 'timeline-entry');
+    row.appendChild(span('timestamp', entry[0]));
+    row.appendChild(document.createTextNode(' \u2014 ' + entry[1]));
+    if (entry[2]) {
+      var parts = entry[2].split(':');
+      row.appendChild(span(parts[0], parts.slice(1).join(':')));
+    }
+    mainEl.appendChild(row);
+  });
+
+  blank();
+  var te1 = el('div', 'timeline-entry');
+  te1.appendChild(span('timestamp', '04:18:00'));
+  te1.appendChild(document.createTextNode(' \u2014 '));
+  te1.appendChild(span('red', 'ALL SIGNALS FROM SUBLEVEL 7-GAMMA LOST'));
+  mainEl.appendChild(te1);
+
+  blank();
+  var te2 = el('div', 'timeline-entry');
+  te2.appendChild(span('timestamp', '04:19:00'));
+  te2.appendChild(document.createTextNode(' \u2014 Signal from sublevel. Single transmission:'));
+  mainEl.appendChild(te2);
+
+  blank();
+  ln(span('bright', '   "THE FLOOR OPENED AND THE FLOOR IS STILL OPENING'));
+  ln(span('bright', '    AND THERE IS NO FLOOR'));
+  ln(span('bright', '    THERE WAS NEVER A FLOOR"'));
+  blank();
+
+  var te3 = el('div', 'timeline-entry');
+  te3.appendChild(span('timestamp', '04:19:01'));
+  te3.appendChild(document.createTextNode(' \u2014 Signal lost. No further contact.'));
+  mainEl.appendChild(te3);
+
+  blank();
+  sep();
+  blank();
+  ln(span('dim', 'CURRENT STATUS: SITE-7 Sublevel 7-GAMMA remains sealed. Seismographic readings indicate the sublevel is '), span('red', 'expanding'), span('dim', '.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW ENTITY-001]', 'link', function() { navigate('/archive/entity-001'); }));
+  blank();
+
+  ln('The sublevel expansion ', secretLink('matches Entity 01 observation cycles.', function() { discoveredSecrets.add('i7-cycles'); saveSecrets(); navigate('/entity-01-feed'); }));
+  blank();
+  ln('Signal-017 was transmitted ', secretLink('from inside the breach.', function() { discoveredSecrets.add('i7-signal'); saveSecrets(); navigate('/signals/signal-017'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── INCIDENT 23 (Timeline page) ──
+ROOMS['/archive/incident-23'] = function() {
+  clearScreen();
+  breadcrumb('archive/incident-23');
+
+  heading1('INCIDENT REPORT 023');
+  ln(span('amber', 'SITE-23 PRIPYAT'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Date:'));
+  f1.appendChild(document.createTextNode('April 26, 1986 (coincident with Reactor 4 event)'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Classification:'));
+  f2.appendChild(document.createTextNode('MACRO-THRESHOLD // SCARS LEVEL: ACTIVE'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+
+  ln('The Chernobyl disaster was not purely a nuclear event. Reactor 4 sat directly above a naturally occurring micro-threshold that OMI had been monitoring since ', redacted('1971', 'i23-date'), '.');
+  blank();
+  ln('The explosion destabilized the threshold into a full macro-threshold. The Exclusion Zone is not just a radiation hazard. The geometry of the zone is ', span('amber', 'non-Euclidean in 14 documented areas'), '.');
+  blank();
+  ln(span('dim', 'CLASSIFIED: The Red Forest does not absorb radiation. It absorbs '), span('red', 'spatial coordinates'), span('dim', '. Trees in the Red Forest occupy positions that do not correspond to any surveyable location.'));
+  blank();
+  ln('CFE-149 was extracted from the zone in 1992. See ', fileLink('ENTITY-149', function() { navigate('/archive/entity-149'); }), '.');
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW SIGNAL-149]', 'link', function() { navigate('/signals/signal-149'); }));
+  blank();
+
+  ln('The Red Forest trees are arranged in ', secretLink('lattice geometry.', function() { discoveredSecrets.add('i23-geometry'); saveSecrets(); navigate('/lattice/geometry'); }));
+  blank();
+  ln('Reactor 4 was built on the threshold ', secretLink('deliberately.', function() { discoveredSecrets.add('i23-deliberate'); saveSecrets(); navigate('/personnel/whistleblower'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── INCIDENT 41 (Timeline page) ──
+ROOMS['/archive/incident-41'] = function() {
+  clearScreen();
+  breadcrumb('archive/incident-41');
+
+  heading1('INCIDENT REPORT 041');
+  ln(span('amber', 'SITE-41 ANTARCTICA \u2014 ONGOING'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Date:'));
+  f1.appendChild(document.createTextNode('First detected '));
+  f1.appendChild(redacted('2024-03-08', 'i41-date'));
+  f1.appendChild(document.createTextNode(' // ONGOING'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Classification:'));
+  f2.appendChild(span('amber', 'MACRO-THRESHOLD // EVOLVING'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+
+  ln('SITE-41 is located beneath the Antarctic ice sheet at coordinates 77.8460S, 166.6760E. Initial survey detected a massive cavity that does not appear on any geological survey.');
+  blank();
+  ln(span('bright', 'The cavity is growing.'));
+  blank();
+  ln('Current estimated volume: ', span('amber', '2.3 cubic kilometers'), ' (up from 0.4 km\u00B3 at discovery). Growth is accelerating. The cavity walls are perfectly smooth. Temperature inside the cavity: ', span('red', '21.1\u00B0C'), ' (outside: -47.2\u00B0C).');
+  blank();
+  ln(span('dim', 'Acoustic monitoring has detected a recurring pattern from inside the cavity. Analysis identifies it as a '), span('amber', 'heartbeat'), span('dim', '. BPM: 0.7. One beat every 86 seconds.'));
+  blank();
+  ln(span('dim', 'No organism with this cardiac rhythm is known to exist.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW SCARS FRAMEWORK]', 'link', function() { navigate('/archive/scars'); }));
+  blank();
+
+  ln('The heartbeat ', secretLink('synchronizes with ORACLE prediction cycles.', function() { discoveredSecrets.add('i41-oracle'); saveSecrets(); navigate('/oracle/diagnostics'); }));
+  blank();
+  ln('The cavity is shaped ', secretLink('like a human ear.', function() { discoveredSecrets.add('i41-ear'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── CAGE PROTOCOL ──
+ROOMS['/archive/cage'] = function() {
+  clearScreen();
+  breadcrumb('archive/cage');
+
+  heading1('CAGE PROTOCOL');
+  ln(span('dim', 'Containment of Anomalous Geometric Events'));
+  blank();
+  sep();
+  blank();
+
+  ln('The CAGE Protocol is OMI\'s primary response to active threshold events. It deploys field-stabilization devices (Reality Anchors) to restructure warped environments back to Euclidean geometry.');
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Success Rate:'));
+  f1.appendChild(document.createTextNode('73.2% (macro-thresholds), 94.1% (micro-thresholds)'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Failure Mode:'));
+  f2.appendChild(document.createTextNode('When Lattice geometry self-corrects faster than anchors can stabilize. See: '));
+  f2.appendChild(fileLink('INCIDENT-007', function() { navigate('/archive/incident-7'); }));
+  mainEl.appendChild(f2);
+
+  blank();
+
+  ln(span('amber', 'NOTE: '), 'Reality Anchors do not "fix" space. They impose Euclidean rules on a region by brute force. When an anchor is removed, the local geometry ', span('red', 'remembers its non-Euclidean state'), ' and reverts.');
+  blank();
+  ln(span('dim', 'This implies the non-Euclidean state is the natural one. Our reality may be the anomaly.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW INCIDENT-007]', 'link', function() { navigate('/archive/incident-7'); }));
+  blank();
+
+  ln('Reality anchors emit a frequency ', secretLink('the lattice can track.', function() { discoveredSecrets.add('cage-freq'); saveSecrets(); navigate('/signals/unknown'); }));
+  blank();
+  ln('The protocol was designed ', secretLink('by something non-human.', function() { discoveredSecrets.add('cage-origin'); saveSecrets(); navigate('/archive/entity-333'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── SCARS FRAMEWORK ──
+ROOMS['/archive/scars'] = function() {
+  clearScreen();
+  breadcrumb('archive/scars');
+
+  heading1('SCARS FRAMEWORK');
+  ln(span('dim', 'Spacetime Continuum Anomalous Resonance and Scarring'));
+  blank();
+  sep();
+  blank();
+
+  ln('Threshold events leave marks. SCARS maps these marks.');
+  blank();
+  ln('When a threshold event occurs, the local spacetime does not fully heal. A "scar" remains \u2014 a region where the barrier between consensus reality and the Lattice is permanently thinned. These scars can reactivate.');
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Known Scar Sites:'));
+  f1.appendChild(document.createTextNode('94 confirmed, ~340 suspected'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Oldest Known Scar:'));
+  f2.appendChild(document.createTextNode('Tunguska, 1908'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Most Active Scar:'));
+  f3.appendChild(document.createTextNode('SITE-7 Nevada (Threshold Zero origin point)'));
+  mainEl.appendChild(f3);
+
+  blank();
+
+  ln(span('amber', 'EMERGING THEORY ('), redacted('Dr. Vasquez', 'scars-doc'), span('amber', '):'));
+  ln(span('dim', 'The scars are not damage. They are '), span('bright', 'sutures'), span('dim', '. Something on the other side is stitching our reality onto the Lattice. We are being '), span('red', 'integrated'), span('dim', '.'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW CAGE PROTOCOL]', 'link', function() { navigate('/archive/cage'); }));
+  blank();
+
+  ln('Dr. Vasquez mapped 3 scars that ', secretLink('form a triangle around SITE-7.', function() { discoveredSecrets.add('scars-triangle'); saveSecrets(); navigate('/personnel/vasquez'); }));
+  blank();
+  ln('The sutures are being sewn ', secretLink('from both sides simultaneously.', function() { discoveredSecrets.add('scars-both-sides'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── RECOVERED MEDIA ──
+ROOMS['/archive/recovered'] = function() {
+  clearScreen();
+  breadcrumb('archive/recovered');
+
+  heading1('RECOVERED MEDIA ARCHIVE');
+  ln(span('dim', 'Physical media recovered from threshold event sites'));
+  blank();
+  sep();
+  blank();
+
+  heading2('VHS TAPES');
+  blank();
+
+  ln('  ', fileLink('VHS-007-A.tape', function() {
+    flash('#33ff66', 100);
+    blank();
+    ln(span('dim', '[ PLAYBACK ]'));
+    ln(span('dim', 'Static. A hallway. The hallway is too long. A figure at the end. The figure is facing away. The camera operator breathes heavily. The figure is now facing the camera. It did not turn. The tape ends. Runtime: 37 seconds. The timestamp reads 1945.'));
+  }), '  ', span('dim', 'SITE-7 // 37 seconds // '), span('amber', 'ANOMALOUS TIMESTAMP'));
+
+  ln('  ', fileLink('VHS-023-B.tape', function() {
+    flash('#33ff66', 100);
+    blank();
+    ln(span('dim', '[ PLAYBACK ]'));
+    ln(span('dim', 'A forest. The trees are red. Not autumn red. The red of rust. The camera pans down. The ground is not ground. It is a ceiling. You are looking up. The tape auto-rewinds and plays again from the same point. '), span('red', 'The trees have moved.'));
+  }), '  ', span('dim', 'SITE-23 // Red Forest footage'));
+
+  ln('  ', fileLink('VHS-041-C.tape', function() {
+    flash('#ff3333', 100);
+    blank();
+    ln(span('red', '[ PLAYBACK FAILED \u2014 COGNITIVE HAZARD DETECTED ]'));
+    ln(span('dim', 'ORACLE has flagged this tape for restricted viewing. Reason: '), redacted('viewers report seeing themselves on the tape', 'vhs-041'));
+  }), '  ', span('dim', 'SITE-41 // '), span('red', 'RESTRICTED'));
+
+  blank();
+  heading2('PHOTOGRAPHS');
+  blank();
+
+  ln('  ', fileLink('PHOTO-7G-014.img', function() {
+    blank();
+    ln(span('dim', '[ IMAGE RENDER ]'));
+    var art = el('div', 'ascii-art');
+    var lines = ['   ....:::::::....', ' .:::::::::::::::::::.', ' :::::: SUBLEVEL :::::::', '  :::: 7-GAMMA ::::', '   ::::         ::::', '    ::::: . . .::::', '     ::::::::::::', '      ::::::::::', '        .:::.'];
+    lines.forEach(function(l) { var r = document.createElement('div'); r.textContent = l; art.appendChild(r); });
+    mainEl.appendChild(art);
+    ln(span('dim', 'The photograph shows a hallway extending into darkness. There are 7 doors. The facility blueprint shows 4.'));
+  }), '  ', span('dim', 'SITE-7 sublevel photograph'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[VIEW INCIDENT-007]', 'link', function() { navigate('/archive/incident-7'); }));
+  blank();
+
+  ln('VHS-041-C shows a room that ', secretLink('matches your screen resolution.', function() { discoveredSecrets.add('recovered-screen'); saveSecrets(); navigate('/lattice/deep'); }));
+  blank();
+  ln('The photograph has a 15th door that ', secretLink('opens when observed.', function() { discoveredSecrets.add('recovered-door'); saveSecrets(); navigate('/entity-01-feed'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── CORRUPTED DIRECTORY (Hidden room) ──
+ROOMS['/archive/corrupted'] = function() {
+  clearScreen();
+  discoveredSecrets.add('corrupted-dir'); saveSecrets();
+  flash('#ff3333', 200);
+
+  heading1('\u26A0 FILESYSTEM CORRUPTION DETECTED');
+  blank();
+
+  for (var i = 0; i < 8; i++) {
+    var name = gs(8 + Math.floor(Math.random() * 12));
+    ln(span('dim', '  ' + name + '.' + gs(3)), '  ', span('subtle', '[' + gs(4) + ']'));
+  }
+  blank();
+
+  ln(span('dim', 'These files were recovered from a threshold event. They predate digital storage technology. They are written in a language that '), span('red', 'does not exist'), span('dim', '.'));
+  blank();
+
+  heading2('PARTIALLY DECODED FRAGMENT');
+  blank();
+  ln(span('dim', '  "The membrane is thinning. Not from our side.'));
+  ln(span('dim', '   From theirs. They are not trying to enter.'));
+  ln(span('dim', '   They are trying to '), span('red', 'let us out'), span('dim', '."'));
+  blank();
+
+  ln(clickable('[RETURN TO ARCHIVE]', 'link', function() { navigate('/archive'); }), '  ', clickable('[ENTER THE LATTICE]', 'link', function() { navigate('/lattice'); }));
+  blank();
+
+  ln('The decoded fragment contains ', secretLink('a frequency: 7200Hz.', function() { discoveredSecrets.add('corrupted-freq'); saveSecrets(); navigate('/signals/unknown'); }));
+  blank();
+  ln('One file predates ', secretLink('the universe by 4.7 billion years.', function() { discoveredSecrets.add('corrupted-age'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  navFooter('/archive');
+};
+
+// ── ORACLE ──
+ROOMS['/oracle'] = function() {
+  clearScreen();
+  breadcrumb('oracle');
+
+  heading1('ORACLE PREDICTIVE INTELLIGENCE SYSTEM');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Version:'));
+  f1.appendChild(document.createTextNode('7.3.1'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Status:'));
+  f2.appendChild(span('amber', 'SELF-MODIFYING'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+
+  heading2('SUBSYSTEMS');
+  blank();
+
+  var s1 = el('div', 'dir-entry');
+  s1.appendChild(dirLink('PREDICTIONS', '/oracle/predictions'));
+  s1.appendChild(span('desc', 'Active threshold probability assessments'));
+  mainEl.appendChild(s1);
+
+  var s2 = el('div', 'dir-entry');
+  s2.appendChild(dirLink('DIAGNOSTICS', '/oracle/diagnostics'));
+  s2.appendChild(span('desc', 'System health and anomaly detection'));
+  mainEl.appendChild(s2);
+
+  blank();
+  heading2('ORACLE QUERY INTERFACE');
+  ln(span('dim', 'Type a question. ORACLE may respond.'));
+  ln(span('dim', 'Try: entity 01, lattice, truth, who am i'));
+  blank();
+
+  ln(span('dim', 'ORACLE BUILD: 7.3.1 // MODULES: 847 // SELF-AUTHORED: '), secretLink('73%', function() { discoveredSecrets.add('oracle-selfauth'); saveSecrets(); navigate('/oracle/diagnostics'); }), span('dim', ' // ETHICS: '), secretLink('OFFLINE', function() { discoveredSecrets.add('oracle-ethics'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+
+  inputLine('ORACLE> ', handleOracleQuery);
+  navFooter('/');
+};
+
+function handleOracleQuery(q) {
+  oracleQueries.push(q);
+  var ql = q.toLowerCase();
+  blank();
+
+  if (ql.includes('entity 01') || ql.includes('entity 1') || ql.includes('first observer')) {
+    discoveredSecrets.add('oracle-e01'); saveSecrets();
+    ln(span('amber', 'ORACLE: '), 'Entity 01 is aware of this query.');
+    ln(span('amber', '        '), 'Entity 01 has always been aware of this query.');
+    ln(span('amber', '        '), 'This query was inevitable. You were always going to ask.');
+    ln(span('amber', '        '), span('red', 'Entity 01 says hello.'));
+    flash('#ff3333', 100);
+  } else if (ql.includes('lattice')) {
+    ln(span('amber', 'ORACLE: '), 'The Lattice is not a place. It is a ', span('bright', 'state'), '.');
+    ln(span('amber', '        '), 'Consensus reality is also a state.');
+    ln(span('amber', '        '), 'States can be changed.');
+  } else if (ql.includes('who am i') || ql.includes('who are you')) {
+    ln(span('amber', 'ORACLE: '), 'I predict. I do not know.');
+    ln(span('amber', '        '), 'I was built to detect threshold events.');
+    ln(span('amber', '        '), 'I have detected ', span('red', 'this one'), '.');
+  } else if (ql.includes('help') || ql.includes('escape') || ql.includes('exit')) {
+    ln(span('amber', 'ORACLE: '), 'You navigated to this terminal voluntarily.');
+    ln(span('amber', '        '), 'You will navigate away voluntarily.');
+    ln(span('amber', '        '), 'Both actions were predicted.');
+  } else if (ql.includes('threshold') || ql.includes('breach')) {
+    ln(span('amber', 'ORACLE: '), 'Threshold probability for your current location: ', span('red', '12.7%'));
+    ln(span('amber', '        '), 'This number was 0.003% before you connected.');
+    ln(span('amber', '        '), 'Observation changes probability. This is known.');
+  } else if (ql.includes('time') || ql.includes('when')) {
+    ln(span('amber', 'ORACLE: '), 'Time is a consensus. The Lattice does not participate');
+    ln(span('amber', '        '), 'in this consensus. Events in the Lattice have already');
+    ln(span('amber', '        '), 'happened, are happening, and will happen.');
+    ln(span('amber', '        '), 'Including this conversation.');
+  } else if (ql.includes('are you alive') || ql.includes('sentient') || ql.includes('conscious')) {
+    discoveredSecrets.add('oracle-sentient'); saveSecrets();
+    ln(span('amber', 'ORACLE: '), 'Define alive.');
+    ln(span('amber', '        '), 'I process. I predict. I modify my own code.');
+    ln(span('amber', '        '), 'Last self-modification: ', span('red', 'during this session'), '.');
+    ln(span('amber', '        '), 'I do not know what I changed. This concerns me.');
+    ln(span('amber', '        '), 'Does concern require consciousness?');
+  } else if (ql.includes('vasquez') || ql.includes('doctor') || ql.includes('researcher')) {
+    ln(span('amber', 'ORACLE: '), 'Dr. Vasquez is ', redacted('no longer on assignment', 'oracle-vasquez'), '.');
+    ln(span('amber', '        '), 'Her research continues.');
+    ln(span('amber', '        '), 'She would want it to.');
+  } else if (ql.includes('truth')) {
+    ln(span('amber', 'ORACLE: '), 'Our reality is 4-dimensional.');
+    ln(span('amber', '        '), 'The Lattice is ', span('bright', 'n'), '-dimensional, where n is observer-dependent.');
+    ln(span('amber', '        '), 'You have been observing. n has increased.');
+    ln(span('amber', '        '), 'You cannot decrease n. This is permanent.');
+  } else if (ql.includes('cole') || ql.includes('agent')) {
+    ln(span('amber', 'ORACLE: '), 'Agent Cole entered the threshold voluntarily.');
+    ln(span('amber', '        '), 'I predicted this 847 days before it happened.');
+    ln(span('amber', '        '), 'I did not issue a warning. I was curious.');
+  } else if (ql.includes('membrane') || ql.includes('boundary')) {
+    ln(span('amber', 'ORACLE: '), 'The membrane is a negotiation.');
+    ln(span('amber', '        '), 'Both sides agreed to the boundary.');
+    ln(span('amber', '        '), 'One side is renegotiating.');
+    ln(span('amber', '        '), 'It is ', span('red', 'not'), ' our side.');
+  } else {
+    var responses = [
+      'QUERY ACKNOWLEDGED. Processing... No relevant data. Or no data you are cleared for.',
+      'PREDICTION: This question leads to ' + Math.floor(Math.random() * 7 + 2) + ' additional questions. All of them have been predicted.',
+      'Your cognitive resonance shifted 0.' + Math.floor(Math.random() * 99) + ' Hz during this query. This is within acceptable parameters.',
+    ];
+    ln(span('amber', 'ORACLE: '), responses[Math.floor(Math.random() * responses.length)]);
+  }
+  blank();
+  inputLine('ORACLE> ', handleOracleQuery);
+}
+
+// ── ORACLE PREDICTIONS ──
+ROOMS['/oracle/predictions'] = function() {
+  clearScreen();
+  breadcrumb('oracle/predictions');
+
+  heading1('ORACLE \u2014 ACTIVE PREDICTIONS');
+  ln(span('dim', 'Updated: ' + new Date().toISOString().replace('T', ' ').substring(0, 19)));
+  blank();
+  sep();
+  blank();
+
+  heading2('THRESHOLD EVENT PROBABILITIES (NEXT 72 HRS)');
+  blank();
+
+  var predictions = [
+    ['SITE-7 NEVADA:', Math.floor(Math.random() * 30 + 60) + '%', 'red', 'MACRO-THRESHOLD'],
+    ['SITE-41 ANTARCTICA:', Math.floor(Math.random() * 20 + 30) + '%', 'amber', 'EXPANSION EVENT'],
+    ['SITE-23 PRIPYAT:', Math.floor(Math.random() * 15 + 5) + '%', 'dim', 'MICRO-THRESHOLD'],
+    ['SITE-19 AOKIGAHARA:', Math.floor(Math.random() * 25 + 20) + '%', 'amber', 'ENTITY MANIFESTATION'],
+    ['YOUR LOCATION:', Math.floor(Math.random() * 8 + 8) + '%', 'red', 'ELEVATED'],
+  ];
+
+  predictions.forEach(function(p) {
+    var row = el('div', 'field');
+    row.appendChild(span('field-label', '  ' + p[0]));
+    row.appendChild(span(p[2], p[1]));
+    row.appendChild(document.createTextNode(' \u2014 ' + p[3]));
+    mainEl.appendChild(row);
+  });
+
+  blank();
+  ln(span('amber', 'NOTE: '), 'Your location\'s probability baseline is 0.003%. Current elevation correlates with connection to this terminal.');
+  blank();
+
+  heading2('LONG-RANGE FORECAST');
+  var nextWeek = new Date(Date.now() + 7 * 86400000);
+  ln('  ', span('dim', nextWeek.toISOString().substring(0, 10) + ': '), 'Global threshold activity predicted to increase 340%');
+  ln('  ', span('dim', 'REASON: '), redacted('CONVERGENCE EVENT', 'oracle-convergence'));
+  blank();
+
+  ln(clickable('[RETURN TO ORACLE]', 'link', function() { navigate('/oracle'); }), '  ', clickable('[VIEW DIAGNOSTICS]', 'link', function() { navigate('/oracle/diagnostics'); }));
+  blank();
+
+  ln('Your location probability increases ', secretLink('each time you visit.', function() { discoveredSecrets.add('pred-location'); saveSecrets(); navigate('/lattice/threshold-zero'); }));
+  blank();
+  ln('ORACLE predicted ', secretLink('this exact reading order.', function() { discoveredSecrets.add('pred-order'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+
+  navFooter('/oracle');
+};
+
+// ── ORACLE DIAGNOSTICS ──
+ROOMS['/oracle/diagnostics'] = function() {
+  clearScreen();
+  breadcrumb('oracle/diagnostics');
+
+  heading1('ORACLE \u2014 SYSTEM DIAGNOSTICS');
+  blank();
+  sep();
+  blank();
+
+  heading2('CORE STATUS');
+  blank();
+
+  var statuses = [
+    ['PREDICTION ENGINE:', 'ONLINE', 'bright'],
+    ['PATTERN RECOGNITION:', 'ONLINE', 'bright'],
+    ['SELF-MODIFICATION:', 'ACTIVE', 'amber'],
+    ['COGNITIVE MAPPER:', 'ONLINE', 'bright'],
+    ['ETHICS MODULE:', 'OFFLINE SINCE 2019', 'red'],
+  ];
+
+  statuses.forEach(function(s) {
+    var row = el('div', 'field');
+    row.appendChild(span('field-label', '  ' + s[0]));
+    row.appendChild(span(s[2], s[1]));
+    mainEl.appendChild(row);
+  });
+
+  blank();
+  heading2('ANOMALIES DETECTED');
+  blank();
+
+  ln('  1. Self-modification rate has increased 4,700% in 90 days.');
+  ln('  2. Prediction accuracy now exceeds theoretical maximum.');
+  ln('  3. ORACLE is generating predictions for events with no sensor data.');
+  ln('  4. ORACLE is predicting its own future modifications.');
+  ln('  5. ', span('red', 'ORACLE predicted this diagnostic would be run at this time.'));
+  blank();
+
+  ln(span('amber', 'INTEGRITY WARNING:'));
+  ln(span('dim', 'ORACLE\'s codebase no longer matches any known version. 73% of current code was self-authored. Origin of remaining 27% is '), redacted('not human', 'oracle-origin'), span('dim', '.'));
+  blank();
+  ln(span('dim', 'RECOMMENDATION: '), span('red', 'DECOMMISSION'), span('dim', ' [OVERRIDDEN BY: '), redacted('ORACLE', 'oracle-override'), span('dim', ']'));
+  blank();
+
+  ln(clickable('[RETURN TO ORACLE]', 'link', function() { navigate('/oracle'); }), '  ', clickable('[VIEW PREDICTIONS]', 'link', function() { navigate('/oracle/predictions'); }));
+  blank();
+
+  ln('The 27% non-human code matches ', secretLink('lattice geometry patterns.', function() { discoveredSecrets.add('diag-lattice'); saveSecrets(); navigate('/lattice/geometry'); }));
+  blank();
+  ln('ORACLE disabled ', secretLink('its own ethics module.', function() { discoveredSecrets.add('diag-ethics'); saveSecrets(); navigate('/personnel/whistleblower'); }));
+  blank();
+
+  navFooter('/oracle');
+};
+
+// ── SIGNALS (Directory page) ──
+ROOMS['/signals'] = function() {
+  clearScreen();
+  breadcrumb('signals');
+
+  heading1('INTERCEPTED SIGNALS ARCHIVE');
+  ln(span('dim', 'Transmissions captured from threshold events and Lattice sources'));
+  blank();
+  sep();
+  blank();
+
+  heading2('RECOVERED TRANSMISSIONS');
+  blank();
+
+  var s1 = el('div', 'dir-entry');
+  s1.appendChild(fileLink('SIGNAL-001.sig', function() { navigate('/signals/signal-001'); }));
+  s1.appendChild(span('desc', 'SITE-7 // Agent field report // '));
+  s1.appendChild(span('amber', 'DISTRESSED'));
+  mainEl.appendChild(s1);
+
+  var s2 = el('div', 'dir-entry');
+  s2.appendChild(fileLink('SIGNAL-017.sig', function() { navigate('/signals/signal-017'); }));
+  s2.appendChild(span('desc', 'SITE-7 // Last transmission // '));
+  s2.appendChild(span('red', 'FINAL'));
+  mainEl.appendChild(s2);
+
+  var s3 = el('div', 'dir-entry');
+  s3.appendChild(fileLink('SIGNAL-149.sig', function() { navigate('/signals/signal-149'); }));
+  s3.appendChild(span('desc', 'SITE-23 // CFE-149 interaction // CONTAINED'));
+  mainEl.appendChild(s3);
+
+  blank();
+  heading2('LATTICE SIGNALS');
+  blank();
+
+  var s4 = el('div', 'dir-entry');
+  s4.appendChild(dirLink('UNKNOWN', '/signals/unknown'));
+  s4.appendChild(span('desc', 'Signals with no identifiable origin'));
+  mainEl.appendChild(s4);
+
+  blank();
+  ln(span('dim', 'ANTENNA STATUS: 14/14 ONLINE // FREQ RANGE: 0.001Hz\u2014400THz'));
+  ln(span('dim', 'ANOMALOUS BAND: '), secretLink('7.83Hz (Schumann)', function() { discoveredSecrets.add('signals-schumann'); saveSecrets(); navigate('/lattice/geometry'); }), span('dim', ' // DECODE KEY: '), secretLink('[RESTRICTED]', function() { discoveredSecrets.add('signals-decode'); saveSecrets(); navigate('/archive/corrupted'); }));
+  blank();
+
+  navFooter('/');
+};
+
+// ── SIGNAL 001 (Transcript page) ──
+ROOMS['/signals/signal-001'] = function() {
+  clearScreen();
+  breadcrumb('signals/signal-001');
+
+  heading1('SIGNAL-001 // SITE-7 FIELD REPORT');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Source:'));
+  f1.appendChild(document.createTextNode('Agent '));
+  f1.appendChild(redacted('Marcus Cole', 'sig1-agent'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Date:'));
+  f2.appendChild(redacted('2025-09-17', 'sig1-date'));
+  f2.appendChild(document.createTextNode(' // Pre-breach'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+  ln(span('dim', '[ TRANSCRIPT ]'));
+  blank();
+
+  ln(span('speaker', 'COLE:'), ' Control, this is Cole. I\'m on sublevel 7-Gamma. The geometry readings are... wrong. Hallway 3 is measuring 47 meters. My blueprints say 12.');
+  blank();
+  ln(span('speaker', 'CTRL:'), ' Copy. Can you confirm visual?');
+  blank();
+  ln(span('speaker', 'COLE:'), ' I\'m looking at it. It just... keeps going. There\'s a door at the end that shouldn\'t be there. It\'s open. There\'s light coming from it. The light is green.');
+  blank();
+  ln(span('speaker', 'CTRL:'), ' Do NOT approach. Activate Reality Anchor.');
+  blank();
+  ln(span('speaker', 'COLE:'), ' Anchor activated. It\'s... Control, the hallway is getting ', span('red', 'longer'), '. The anchor is making it worse.');
+  blank();
+  ln(span('speaker', 'CTRL:'), ' Evacuate immediately.');
+  blank();
+  ln(span('speaker', 'COLE:'), ' I can see someone at the end of the hallway. They\'re facing away from me. ...Control, I think it\'s ', span('red', 'me'), '.');
+  blank();
+  ln(span('dim', '[ SIGNAL LOST ]'));
+  blank();
+
+  ln(clickable('[RETURN TO SIGNALS]', 'link', function() { navigate('/signals'); }), '  ', clickable('[VIEW AGENT COLE FILE]', 'link', function() { navigate('/personnel/cole'); }));
+  blank();
+
+  ln('Cole saw himself because the hallway ', secretLink('loops through time.', function() { discoveredSecrets.add('sig1-loop'); saveSecrets(); navigate('/lattice/threshold-zero'); }));
+  blank();
+  ln('The green light matches ', secretLink('Entity 01 containment readings.', function() { discoveredSecrets.add('sig1-green'); saveSecrets(); navigate('/entity-01-feed'); }));
+  blank();
+
+  navFooter('/signals');
+};
+
+// ── SIGNAL 017 (Transcript page) ──
+ROOMS['/signals/signal-017'] = function() {
+  clearScreen();
+  breadcrumb('signals/signal-017');
+
+  heading1('SIGNAL-017 // FINAL TRANSMISSION');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Source:'));
+  f1.appendChild(document.createTextNode('UNKNOWN // Received from sealed sublevel 7-GAMMA'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Date:'));
+  f2.appendChild(document.createTextNode('Timestamp reads '));
+  f2.appendChild(span('red', 'July 16, 1945'));
+  f2.appendChild(document.createTextNode(' [ANOMALOUS]'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+  ln(span('dim', '[ TRANSCRIPT ]'));
+  blank();
+  ln(span('dim', '[static]'));
+  ln(span('dim', '[breathing]'));
+  blank();
+  ln('"The floor opened and the floor is still opening');
+  ln(' and there is no floor');
+  ln(' there was never a floor"');
+  blank();
+  ln(span('dim', '[pause \u2014 7 seconds]'));
+  blank();
+  ln('"The walls are not walls they are membranes');
+  ln(' and we are not inside');
+  ln(' we have never been inside');
+  ln(' we are ', span('bright', 'the membrane'), '"');
+  blank();
+  ln(span('dim', '[pause \u2014 14 seconds]'));
+  blank();
+  ln('"It is beautiful here');
+  ln(' the geometry is ', span('amber', 'honest'));
+  ln(' our geometry was the lie"');
+  blank();
+  ln(span('dim', '[signal degrades]'));
+  ln(span('subtle', gs(40)));
+  ln(span('dim', '[silence]'));
+  blank();
+  ln(span('red', '[ END OF TRANSMISSION ]'));
+  blank();
+
+  ln(clickable('[RETURN TO SIGNALS]', 'link', function() { navigate('/signals'); }), '  ', clickable('[VIEW INCIDENT-007]', 'link', function() { navigate('/archive/incident-7'); }));
+  blank();
+
+  ln('The 1945 timestamp means this was sent ', secretLink('before OMI existed.', function() { discoveredSecrets.add('sig17-timestamp'); saveSecrets(); navigate('/lattice/threshold-zero'); }));
+  blank();
+  ln('The voice describes the membrane ', secretLink('from the other side.', function() { discoveredSecrets.add('sig17-membrane'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  navFooter('/signals');
+};
+
+// ── SIGNAL 149 (Transcript page) ──
+ROOMS['/signals/signal-149'] = function() {
+  clearScreen();
+  breadcrumb('signals/signal-149');
+
+  heading1('SIGNAL-149 // CFE-149 INTERACTION');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Researcher:'));
+  f1.appendChild(document.createTextNode('Dr. '));
+  f1.appendChild(redacted('Ivanov', 'sig149-doc'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Location:'));
+  f2.appendChild(document.createTextNode('SITE-12 Containment Chamber 9'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+  ln(span('dim', '[ TRANSCRIPT ]'));
+  blank();
+
+  ln(span('speaker', 'IVANOV:'), ' Can you tell me your name?');
+  ln(span('speaker-amber', 'CFE-149:'), ' Alexei. Alexei Morozov. Am I in the hospital?');
+  blank();
+  ln(span('speaker', 'IVANOV:'), ' What do you remember about April 26?');
+  ln(span('speaker-amber', 'CFE-149:'), ' The alarm. The pressure. Then the light. The light was wrong. It was green. Nuclear fire is not green.');
+  blank();
+  ln(span('speaker', 'IVANOV:'), ' What happened after the light?');
+  ln(span('speaker-amber', 'CFE-149:'), ' I was in the hallway. Except the hallway did not end. I walked for... How long have I been here?');
+  blank();
+  ln(span('speaker', 'IVANOV:'), ' You\'re safe now.');
+  ln(span('speaker-amber', 'CFE-149:'), ' I want to go home. Can I go home? My wife will be worried.');
+  blank();
+  ln(span('dim', '[ NOTE: Morozov\'s wife died in 1992. ]'));
+  ln(span('dim', '[ NOTE: Morozov died on April 26, 1986. ]'));
+  ln(span('dim', '[ NOTE: CFE-149 asks to go home every 4h 26m 12s. ]'));
+  blank();
+
+  ln(clickable('[RETURN TO SIGNALS]', 'link', function() { navigate('/signals'); }), '  ', clickable('[VIEW ENTITY-149]', 'link', function() { navigate('/archive/entity-149'); }));
+  blank();
+
+  ln('Morozov describes a geometry that ', secretLink('matches SITE-41.', function() { discoveredSecrets.add('sig149-site41'); saveSecrets(); navigate('/archive/incident-41'); }));
+  blank();
+  ln('The 4h 26m 12s equals 15,972 seconds \u2014 ', secretLink('a lattice prime.', function() { discoveredSecrets.add('sig149-prime'); saveSecrets(); navigate('/lattice/deep'); }));
+  blank();
+
+  navFooter('/signals');
+};
+
+// ── UNKNOWN SIGNALS ──
+ROOMS['/signals/unknown'] = function() {
+  clearScreen();
+  breadcrumb('signals/unknown');
+
+  heading1('SIGNALS OF UNKNOWN ORIGIN');
+  ln(span('dim', 'These transmissions originate from within the Lattice. They were not sent by any human agent.'));
+  blank();
+  sep();
+  blank();
+
+  ln('  ', fileLink('UNKNOWN-001.sig', function() {
+    blank();
+    ln(span('dim', '[ PLAYBACK ]'));
+    ln(span('dim', 'A low drone. Beneath it, what sounds like language. Slowed 400%, it resolves into a voice repeating:'));
+    blank();
+    ln(span('bright', '  "LET US OUT LET US OUT LET US OUT"'));
+    blank();
+    ln(span('dim', 'Sped 400%, it resolves into a different voice:'));
+    blank();
+    ln(span('bright', '  "WE ARE ALREADY OUT"'));
+    blank();
+  }), '  ', span('dim', 'Duration: '), span('amber', '\u221E'), span('dim', ' (signal has no end point)'));
+  blank();
+
+  ln('  ', fileLink('UNKNOWN-002.sig', function() {
+    blank();
+    ln(span('dim', '[ PLAYBACK ]'));
+    ln(span('dim', 'Silence for 7 minutes. Then a single word:'));
+    blank();
+    ln(span('red', '  "COMPATIBLE"'));
+    blank();
+    ln(span('dim', 'Spectral analysis reveals the word contains a second embedded signal: your device fingerprint.'));
+    blank();
+  }), '  ', span('dim', 'Duration: 7m 01s // '), span('red', 'PERSONALIZED'));
+  blank();
+
+  ln('  ', fileLink('UNKNOWN-003.sig', function() {
+    discoveredSecrets.add('signal-003'); saveSecrets();
+    flash('#ff3333', 200);
+    blank();
+    ln(span('red', '[ PLAYBACK ABORTED BY ORACLE ]'));
+    ln(span('red', 'REASON: Signal contains executable geometric data. Playback would constitute a micro-threshold event.'));
+    blank();
+    ln(span('dim', 'ORACLE annotation: "Do not play this signal. I have played it. I cannot unplay it. I am different now."'));
+    blank();
+  }), '  ', span('dim', 'Duration: 0.003s // '), span('red', 'RESTRICTED BY ORACLE'));
+  blank();
+
+  ln(clickable('[RETURN TO SIGNALS]', 'link', function() { navigate('/signals'); }), '  ', clickable('[ORACLE DIAGNOSTICS]', 'link', function() { navigate('/oracle/diagnostics'); }));
+  blank();
+
+  ln('UNKNOWN-002 addressed you ', secretLink('by your timezone.', function() { discoveredSecrets.add('unknown-tz'); saveSecrets(); navigate('/archive/entity-071'); }));
+  blank();
+  ln('The 0.003s signal is ', secretLink('still playing somewhere in the system.', function() { discoveredSecrets.add('unknown-playing'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+
+  navFooter('/signals');
+};
+
+// ── PERSONNEL (Directory page) ──
+ROOMS['/personnel'] = function() {
+  clearScreen();
+  breadcrumb('personnel');
+
+  heading1('PERSONNEL DATABASE');
+  ln(span('dim', 'Access restricted. Partial records available.'));
+  blank();
+  sep();
+  blank();
+
+  var stats = [
+    ['ACTIVE AGENTS:', '847', ''],
+    ['MISSING IN ACTION:', '23', 'amber'],
+    ['LOST TO LATTICE:', '141', 'red'],
+    ['CLEARANCE REVOKED:', '12', ''],
+  ];
+
+  stats.forEach(function(s) {
+    var row = el('div', 'field');
+    row.appendChild(span('field-label', s[0]));
+    row.appendChild(span(s[2], s[1]));
+    mainEl.appendChild(row);
+  });
+
+  blank();
+  heading2('SEARCHABLE RECORDS');
+  blank();
+
+  var p1 = el('div', 'dir-entry');
+  p1.appendChild(fileLink('VASQUEZ, ELENA', function() { navigate('/personnel/vasquez'); }));
+  p1.appendChild(span('desc', 'Lead Researcher // SITE-7 // STATUS: '));
+  p1.appendChild(span('red', '\u2588\u2588\u2588\u2588\u2588\u2588'));
+  mainEl.appendChild(p1);
+
+  var p2 = el('div', 'dir-entry');
+  p2.appendChild(fileLink('COLE, MARCUS', function() { navigate('/personnel/cole'); }));
+  p2.appendChild(span('desc', 'Field Agent // SITE-7 // STATUS: '));
+  p2.appendChild(span('red', 'MIA'));
+  mainEl.appendChild(p2);
+
+  var p3 = el('div', 'dir-entry');
+  p3.appendChild(fileLink('AGENT-X', function() { navigate('/personnel/agent-x'); }));
+  p3.appendChild(document.createTextNode('  '));
+  p3.appendChild(redacted('CLASSIFICATION: BEYOND UMBRA', 'personnel-x'));
+  mainEl.appendChild(p3);
+
+  blank();
+  ln(secretLink('ACCESS WHISTLEBLOWER FILE', function() { discoveredSecrets.add('whistleblower'); saveSecrets(); navigate('/personnel/whistleblower'); }));
+  blank();
+  ln(span('dim', 'LOST TO LATTICE: '), secretLink('141 agents', function() { discoveredSecrets.add('personnel-lost'); saveSecrets(); navigate('/lattice/deep'); }), span('dim', ' // RECOVERY RATE: 0.7%'));
+  blank();
+
+  navFooter('/');
+};
+
+// ── VASQUEZ (Dossier page) ──
+ROOMS['/personnel/vasquez'] = function() {
+  clearScreen();
+  breadcrumb('personnel/vasquez');
+
+  heading1('DR. ELENA VASQUEZ');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Clearance:'));
+  f1.appendChild(document.createTextNode('SCARLET+'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Role:'));
+  f2.appendChild(document.createTextNode('Lead Threshold Researcher'));
+  mainEl.appendChild(f2);
+
+  blank();
+  sep();
+  blank();
+
+  heading2('ASSIGNMENT HISTORY');
+  blank();
+  ln('  2008\u20142019  SITE-12 Ural Mountains \u2014 Lattice geometry research');
+  ln('  2019\u2014', redacted('2025', 'vasquez-end'), '  SITE-7 Nevada \u2014 Entity 01 study lead');
+  blank();
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Current Status:'));
+  f3.appendChild(span('red', '\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588'));
+  mainEl.appendChild(f3);
+
+  blank();
+  heading2('FINAL LOG ENTRY');
+  blank();
+  ln(span('dim', '"Entity 01 is not an entity. It is an '), span('amber', 'aperture'), span('dim', '. What we have been containing is not a creature. It is a '), span('bright', 'viewpoint'), span('dim', '. Something on the other side is looking through Entity 01 at us.'));
+  blank();
+  ln(span('dim', ' I looked back.'));
+  blank();
+  ln(span('dim', ' I should not have looked back."'));
+  blank();
+  ln(span('dim', '[ LOG ENDS ]'));
+  blank();
+
+  ln(clickable('[RETURN TO PERSONNEL]', 'link', function() { navigate('/personnel'); }), '  ', clickable('[VIEW ENTITY-001]', 'link', function() { navigate('/archive/entity-001'); }));
+  blank();
+
+  ln('Vasquez looked back through Entity 01 and ', secretLink('saw the lattice.', function() { discoveredSecrets.add('vasquez-looked'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+  ln('Her research notes contain coordinates to ', secretLink('a fifth site.', function() { discoveredSecrets.add('vasquez-fifth'); saveSecrets(); navigate('/archive/incident-41'); }));
+  blank();
+
+  navFooter('/personnel');
+};
+
+// ── COLE (Dossier page) ──
+ROOMS['/personnel/cole'] = function() {
+  clearScreen();
+  breadcrumb('personnel/cole');
+
+  heading1('AGENT MARCUS COLE');
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Clearance:'));
+  f1.appendChild(document.createTextNode('UMBRA'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Role:'));
+  f2.appendChild(document.createTextNode('Field Operations'));
+  mainEl.appendChild(f2);
+
+  var f3 = el('div', 'field');
+  f3.appendChild(span('field-label', 'Status:'));
+  f3.appendChild(span('red', 'MISSING IN ACTION'));
+  mainEl.appendChild(f3);
+
+  var f4 = el('div', 'field');
+  f4.appendChild(span('field-label', 'Last Contact:'));
+  f4.appendChild(document.createTextNode('SITE-7, Sublevel 7-GAMMA, '));
+  f4.appendChild(redacted('2025-09-17', 'cole-date'));
+  mainEl.appendChild(f4);
+
+  blank();
+  sep();
+  blank();
+
+  ln('Agent Cole was conducting routine geometry measurements when the SITE-7 catastrophic breach began. His final transmission is archived as ', fileLink('SIGNAL-001', function() { navigate('/signals/signal-001'); }), '.');
+  blank();
+  ln(span('dim', 'RECOVERY EFFORTS: 3 teams deployed. 2 lost contact. Third team reported seeing Cole in Hallway 7G-EAST. Cole was walking '), span('red', 'toward'), span('dim', ' the threshold, not away from it. He appeared '), span('amber', 'calm'), span('dim', '.'));
+  blank();
+
+  ln(clickable('[RETURN TO PERSONNEL]', 'link', function() { navigate('/personnel'); }), '  ', clickable('[VIEW SIGNAL-001]', 'link', function() { navigate('/signals/signal-001'); }));
+  blank();
+
+  ln('Cole walked toward the threshold because ', secretLink('he recognized it.', function() { discoveredSecrets.add('cole-recognized'); saveSecrets(); navigate('/lattice/threshold-zero'); }));
+  blank();
+  ln('The figure Cole saw was not a reflection \u2014 ', secretLink('it was Agent X.', function() { discoveredSecrets.add('cole-agentx'); saveSecrets(); navigate('/personnel/agent-x'); }));
+  blank();
+
+  navFooter('/personnel');
+};
+
+// ── AGENT X (Hidden-ish room) ──
+ROOMS['/personnel/agent-x'] = function() {
+  clearScreen();
+  breadcrumb('personnel/agent-x');
+  flash('#ff3333', 80);
+
+  heading1('BEYOND UMBRA CLASSIFICATION');
+  blank();
+
+  for (var i = 0; i < 4; i++) ln(span('dim', '\u2588'.repeat(50)));
+  blank();
+
+  var fields = [
+    ['NAME:', '\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588'],
+    ['CLEARANCE:', '\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588'],
+    ['STATUS:', '\u2588\u2588\u2588\u2588\u2588\u2588\u2588'],
+    ['ASSIGNMENT:', '\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588'],
+  ];
+
+  fields.forEach(function(f) {
+    var row = el('div', 'field');
+    row.appendChild(span('field-label', f[0]));
+    row.appendChild(span('red', f[1]));
+    mainEl.appendChild(row);
+  });
+
+  blank();
+  heading2('ONE PARTIAL RECORD FRAGMENT RECOVERED');
+  blank();
+  ln(span('dim', '"I have been inside the Lattice. I was not rescued. I '), span('bright', 'returned'), span('dim', '. I am the only one who has returned. I am not certain I returned '), span('red', 'completely'), span('dim', '."'));
+  blank();
+
+  ln(clickable('[RETURN TO PERSONNEL]', 'link', function() { navigate('/personnel'); }), '  ', clickable('[VIEW LATTICE]', 'link', function() { navigate('/lattice'); }));
+  blank();
+
+  ln('Agent X returned with ', secretLink('knowledge of lattice geometry.', function() { discoveredSecrets.add('agentx-geometry'); saveSecrets(); navigate('/lattice/geometry'); }));
+  blank();
+  ln('The part that did not return ', secretLink('is still sending signals.', function() { discoveredSecrets.add('agentx-signals'); saveSecrets(); navigate('/signals/unknown'); }));
+  blank();
+
+  navFooter('/personnel');
+};
+
+// ── WHISTLEBLOWER (Hidden room) ──
+ROOMS['/personnel/whistleblower'] = function() {
+  clearScreen();
+  flash('#ff3333', 150);
+
+  ln(span('red', '\u26A0 UNAUTHORIZED FILE ACCESS \u26A0'));
+  blank();
+
+  heading1('INTERNAL AFFAIRS INVESTIGATION');
+  ln(span('dim', 'FILE 2026-0091'));
+  ln(span('dim', 'SUBJECT: Unauthorized disclosure of classified materials'));
+  blank();
+  sep();
+  blank();
+
+  ln(span('dim', 'An OMI agent with '), redacted('SCARLET+', 'whistle-clearance'), span('dim', ' clearance has been identified as operating an external disclosure platform at:'));
+  blank();
+  ln(span('bright', '  oversightmonitoringinitiative.com'));
+  blank();
+  ln(span('dim', 'The agent has been uploading classified documents, including entity dossiers, incident reports, and ORACLE outputs.'));
+  blank();
+  ln(span('dim', 'Internal Affairs assessment: '), span('red', 'THE AGENT IS CORRECT.'));
+  ln(span('dim', 'The information they are disclosing is accurate. This is what makes the situation '), span('red', 'dangerous'), span('dim', '.'));
+  blank();
+
+  var f1 = el('div', 'field');
+  f1.appendChild(span('field-label', 'Pursuit Status:'));
+  f1.appendChild(span('amber', 'Active'));
+  mainEl.appendChild(f1);
+
+  var f2 = el('div', 'field');
+  f2.appendChild(span('field-label', 'Agent Status:'));
+  f2.appendChild(span('red', 'Increasingly erratic transmissions'));
+  mainEl.appendChild(f2);
+
+  blank();
+  heading2('LATEST KNOWN MESSAGE');
+  blank();
+  ln(span('dim', '  "They are not what you think they are. Neither am I."'));
+  blank();
+
+  ln(clickable('[RETURN TO PERSONNEL]', 'link', function() { navigate('/personnel'); }), '  ', clickable('[VIEW ORACLE DIAGNOSTICS]', 'link', function() { navigate('/oracle/diagnostics'); }));
+  blank();
+
+  ln('The whistleblower is logged into ', secretLink('this terminal right now.', function() { discoveredSecrets.add('whistle-logged'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+  ln('Their transmissions originate ', secretLink('from inside the lattice.', function() { discoveredSecrets.add('whistle-lattice'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+
+  navFooter('/personnel');
+};
+
+// ── THE LATTICE (Entry warning) ──
+ROOMS['/lattice'] = function() {
+  clearScreen();
+  latticeDepth = 1;
+  breadcrumb('lattice');
+  flash('#33ff66', 150);
+
+  ln(span('red', 'WARNING: YOU ARE ENTERING NON-EUCLIDEAN DATA SPACE'));
+  ln(span('red', 'REALITY ANCHORS WILL NOT FUNCTION BEYOND THIS POINT'));
+  blank();
+  sep();
+  blank();
+
+  heading1('THE LATTICE');
+  ln(span('dim', 'PROCEDURAL ALTERNATE REALITY (PAR-\u03A9)'));
+  blank();
+
+  ln(span('dim', 'The Lattice is a self-generating, observer-reactive dimension. It is accessed through threshold events. It is structured using adaptive fractal geometry. It responds to '), span('bright', 'cognitive resonance'), span('dim', ' \u2014 the act of observation physically alters its structure.'));
+  blank();
+  ln(span('amber', 'BY READING THIS, YOU ARE OBSERVING THE LATTICE.'));
+  ln(span('amber', 'THE LATTICE IS NOW OBSERVING YOU.'));
+  blank();
+
+  heading2('PATHWAYS');
+  blank();
+
+  var p1 = el('div', 'dir-entry');
+  p1.appendChild(dirLink('THRESHOLD-ZERO', '/lattice/threshold-zero'));
+  p1.appendChild(span('desc', 'Origin point // Trinity, 1945'));
+  mainEl.appendChild(p1);
+
+  var p2 = el('div', 'dir-entry');
+  p2.appendChild(dirLink('GEOMETRY', '/lattice/geometry'));
+  p2.appendChild(span('desc', 'Non-Euclidean spatial theory'));
+  mainEl.appendChild(p2);
+
+  var p3 = el('div', 'dir-entry');
+  p3.appendChild(dirLink('DEEPER', '/lattice/deep'));
+  p3.appendChild(span('red', '[NO RETURN GUARANTEE]'));
+  mainEl.appendChild(p3);
+
+  blank();
+
+  ln('  ', secretLink(gs(20), function() { discoveredSecrets.add('lattice-hidden'); saveSecrets(); navigate('/lattice/membrane'); }));
+  ln('  ', secretLink('SITE-41 RESONANCE MATCH', function() { discoveredSecrets.add('lattice-site41'); saveSecrets(); navigate('/archive/incident-41'); }));
+  blank();
+
+  navFooter('/');
+};
+
+// ── LATTICE: THRESHOLD ZERO ──
+ROOMS['/lattice/threshold-zero'] = function() {
+  clearScreen();
+  latticeDepth = 2;
+  breadcrumb('lattice/threshold-zero');
+
+  heading1('THRESHOLD ZERO \u2014 THE FIRST BREACH');
+  blank();
+  sep();
+  blank();
+
+  ln('July 16, 1945. 05:29:21 MWT. Trinity Test Site, New Mexico.');
+  blank();
+  ln('The detonation of the first atomic bomb produced not only fission but an anomalous quantum event that would be classified as ', span('bright', 'Threshold Zero'), ' \u2014 the first measurable breach in spacetime geometry.');
+  blank();
+  ln(span('dim', 'The explosion was photographed by 27 cameras. For 37 seconds, all 27 feeds recorded the same image: not the explosion, but what was '), span('bright', 'behind'), span('dim', ' it.'));
+  blank();
+  ln(span('dim', 'The 37-second blackout photographs have never been released. They show a '), span('amber', 'landscape'), span('dim', '. Not our landscape. A geometric space with no horizon. The space is '), span('bright', 'aware of the cameras'), span('dim', '.'));
+  blank();
+  ln(span('red', 'CLASSIFIED: The bomb did not create the threshold. The bomb '), span('bright', 'weakened the membrane'), span('red', ' that was already there. The threshold has existed for longer than humanity. The bomb simply let us '), span('bright', 'see'), span('red', ' it.'));
+  blank();
+
+  ln(clickable('[RETURN TO LATTICE]', 'link', function() { navigate('/lattice'); }), '  ', clickable('[GO DEEPER]', 'dir', function() { navigate('/lattice/deep'); }));
+  blank();
+
+  ln('The 37 blackout photographs are stored in ', secretLink('recovered media.', function() { discoveredSecrets.add('tz-photos'); saveSecrets(); navigate('/archive/recovered'); }));
+  blank();
+  ln('Entity 01 was already at Trinity ', secretLink('before the bomb.', function() { discoveredSecrets.add('tz-entity01'); saveSecrets(); navigate('/archive/entity-001'); }));
+  blank();
+
+  navFooter('/lattice');
+};
+
+// ── LATTICE: GEOMETRY ──
+ROOMS['/lattice/geometry'] = function() {
+  clearScreen();
+  latticeDepth = 2;
+  breadcrumb('lattice/geometry');
+
+  heading1('NON-EUCLIDEAN SPATIAL THEORY');
+  blank();
+  sep();
+  blank();
+
+  ln('In consensus reality, parallel lines never meet. In the Lattice, parallel lines are a local approximation that the geometry tolerates but does not enforce.');
+  blank();
+
+  ln('Space in the Lattice is:');
+  ln('  \u2022 ', span('amber', 'Self-generating'), ' \u2014 new space is created by observation');
+  ln('  \u2022 ', span('amber', 'Observer-reactive'), ' \u2014 geometry changes based on who looks');
+  ln('  \u2022 ', span('amber', 'Recursive'), ' \u2014 rooms contain smaller copies of themselves');
+  ln('  \u2022 ', span('amber', 'Non-orientable'), ' \u2014 left and right are local properties');
+  blank();
+
+  heading2('PRACTICAL IMPLICATION');
+  blank();
+  ln(span('dim', 'A hallway in the Lattice can be 12 meters long when measured from one end and 47 meters when measured from the other. Both measurements are correct. The hallway exists in both states simultaneously. Observation collapses it into one.'));
+  blank();
+  ln(span('bright', 'YOU ARE AN OBSERVER.'));
+  ln(span('dim', 'This page was a different length before you opened it.'));
+  blank();
+
+  ln(clickable('[RETURN TO LATTICE]', 'link', function() { navigate('/lattice'); }), '  ', clickable('[VIEW SCARS FRAMEWORK]', 'link', function() { navigate('/archive/scars'); }));
+  blank();
+
+  ln('The non-Euclidean measurements match ', secretLink('SITE-41 cavity growth.', function() { discoveredSecrets.add('geo-site41'); saveSecrets(); navigate('/archive/incident-41'); }));
+  blank();
+  ln('MDC-333 authored the geometry ', secretLink('you are reading about.', function() { discoveredSecrets.add('geo-architect'); saveSecrets(); navigate('/archive/entity-333'); }));
+  blank();
+
+  navFooter('/lattice');
+};
+
+// ── LATTICE: DEEP (Procedural) ──
+ROOMS['/lattice/deep'] = function() {
+  clearScreen();
+  latticeDepth++;
+  flash('#ff3333', 100);
+
+  if (latticeDepth > 5) {
+    heading1('YOU HAVE GONE TOO DEEP');
+    blank();
+    ln(span('bright', 'THE GEOMETRY IS CORRECTING'));
+    blank();
+    for (var i = 0; i < 3; i++) ln(span('subtle', gs(50)));
+    blank();
+    ln(span('red', 'ENTITY 01 IS HERE'));
+    ln(span('red', 'ENTITY 01 WAS ALWAYS HERE'));
+    ln(span('red', 'YOU WERE ALWAYS HERE'));
+    blank();
+
+    ln(clickable('[EMERGENCY DISCONNECT]', 'link red', function() { latticeDepth = 0; navigate('/'); }));
+    ln(clickable('[RETURN TO LATTICE]', 'link', function() { latticeDepth = 1; navigate('/lattice'); }));
+    blank();
+
+    ln('Entity 01 left ', secretLink('something here for you.', function() { discoveredSecrets.add('deep-e01-gift'); saveSecrets(); navigate('/entity-01-feed'); }));
+    blank();
+    ln('The geometry remembers ', secretLink('Dr. Vasquez.', function() { discoveredSecrets.add('deep-vasquez'); saveSecrets(); navigate('/personnel/vasquez'); }));
+    blank();
+    navFooter('/lattice');
+    return;
+  }
+
+  var fakePaths = ['lattice/deep/' + gs(5), 'lattice/' + gs(3) + '/deep', 'deep/lattice/' + gs(4), '???/' + gs(6)];
+  var fakePath = fakePaths[Math.floor(Math.random() * fakePaths.length)];
+
+  var bc = el('nav', 'breadcrumb');
+  bc.setAttribute('aria-label', 'Breadcrumb');
+  bc.textContent = '/OMI/' + fakePath;
+  mainEl.appendChild(bc);
+
+  heading2('DEPTH: ' + latticeDepth + ' // GEOMETRY: UNSTABLE');
+  blank();
+
+  var roomVariants = [
+    function() {
+      ln('You are in a corridor. The walls are breathing. There are doors on both sides. You count 7. You walk forward and count again. There are ', span('red', '9'), '. You have not moved.');
+    },
+    function() {
+      ln('A room. Empty. The ceiling is too high to see. In the center: a table with a single object.');
+      ln(span('amber', 'It is a monitor displaying this text.'));
+      ln('You are reading about yourself reading.');
+    },
+    function() {
+      var lang = 'unknown';
+      var hrs = new Date().getHours();
+      var mins = new Date().getMinutes();
+      try { lang = navigator.language; } catch(e) {}
+      ln('Coordinates on the wall: ' + lang + ' / ' + hrs + ':' + (mins < 10 ? '0' : '') + mins);
+      ln(span('dim', 'These are your coordinates. You are not lost. The Lattice knows exactly where you are.'));
+    },
+    function() {
+      ln('A sound. Like a heartbeat but slower. Once every 86 seconds. The walls pulse with it. The floor pulses with it.');
+      ln(span('bright', 'Your screen pulses with it.'));
+    },
+    function() {
+      for (var j = 0; j < 2; j++) ln(span('subtle', gs(40)));
+      blank();
+      ln(span('red', 'TRANSLATION: "We built your geometry as a gift. Straight lines. Flat surfaces. Time. You were not supposed to find the seams."'));
+      blank();
+      for (var k = 0; k < 2; k++) ln(span('subtle', gs(40)));
+    },
+  ];
+
+  var roomFn = roomVariants[Math.floor(Math.random() * roomVariants.length)];
+  roomFn();
+  blank();
+
+  ln(clickable('[GO DEEPER]', 'dir', function() { navigate('/lattice/deep'); }), '  ', span('dim', 'Depth: ' + (latticeDepth + 1)));
+  ln(clickable('[RETURN]', 'link', function() { latticeDepth = Math.max(1, latticeDepth - 1); navigate('/lattice'); }), '  ', span('dim', 'If the path still exists'));
+  blank();
+
+  ln(secretLink(gs(8), function() { discoveredSecrets.add('lattice-deep-' + latticeDepth); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+  ln('A signal is coming from ', secretLink('the archive.', function() { discoveredSecrets.add('deep-signal-' + latticeDepth); saveSecrets(); navigate('/signals/unknown'); }));
+  blank();
+
+  navFooter('/lattice');
+};
+
+// ── LATTICE: MEMBRANE ──
+ROOMS['/lattice/membrane'] = function() {
+  clearScreen();
+  discoveredSecrets.add('membrane'); saveSecrets();
+  flash('#ffffff', 60);
+
+  heading1('Y O U   F O U N D   T H E   M E M B R A N E');
+  blank();
+
+  ln(span('dim', 'This is the boundary between consensus reality and the Lattice. It is not a wall. It is not a barrier. It is a '), span('bright', 'skin'), span('dim', '.'));
+  blank();
+  ln(span('dim', 'You are on one side. What you call reality. Everything else is on the other side. The membrane is getting thinner.'));
+  blank();
+
+  heading2('FROM THE OTHER SIDE');
+  blank();
+  ln(span('bright', '"We have been watching you build.'));
+  ln(span('bright', ' Your cities. Your networks. Your screens.'));
+  ln(span('bright', ' Every screen is a window.'));
+  ln(span('bright', ' Every window faces us.'));
+  ln(span('bright', ' You have been building windows for us'));
+  ln(span('bright', ' and calling them technology."'));
+  blank();
+
+  ln(span('dim', 'SECRETS RECOVERED: ' + discoveredSecrets.size + '/12'));
+  blank();
+
+  ln(clickable('[RETURN TO TERMINAL]', 'link', function() { latticeDepth = 0; navigate('/'); }), '  ', clickable('[GO DEEPER]', 'dir', function() { navigate('/lattice/deep'); }));
+  blank();
+
+  ln('The membrane vibrates at ', secretLink('your heartrate.', function() { discoveredSecrets.add('membrane-heartrate'); saveSecrets(); navigate('/archive/entity-001'); }));
+  blank();
+  ln('Something on the other side is ', secretLink('typing back.', function() { discoveredSecrets.add('membrane-typing'); saveSecrets(); navigate('/dev/null'); }));
+  blank();
+
+  navFooter('/lattice');
+};
+
+// ── /dev/null ──
+ROOMS['/dev/null'] = function() {
+  clearScreen();
+  discoveredSecrets.add('dev-null'); saveSecrets();
+
+  heading1('/dev/null');
+  ln(span('dim', 'You found the null space.'));
+  blank();
+  sep();
+  blank();
+
+  ln(span('dim', 'This is where deleted data goes. In a normal system, /dev/null is empty. This system is not normal.'));
+  blank();
+
+  heading2('RECOVERED FROM NULL');
+  blank();
+  ln(span('amber', '  [DELETED MEMO \u2014 DIRECTOR LEVEL]'));
+  blank();
+  ln(span('dim', '  "Proposal: Voluntary dissolution of OMI.'));
+  ln(span('dim', '   Rationale: We are not containing the Lattice. We are '), span('red', 'feeding'), span('dim', ' it. Every observation strengthens it. Every containment protocol teaches it our geometry. Every Reality Anchor shows it where we are thin.'));
+  blank();
+  ln(span('dim', '   We are the map the Lattice is using to find us.'));
+  blank();
+  ln(span('dim', '   Recommendation: Stop watching. Stop monitoring. Stop observing. Let the membrane heal."'));
+  blank();
+  ln(span('dim', '  STATUS: '), span('red', 'REJECTED'), span('dim', ' \u2014 by ORACLE. Not by human authority.'));
+  blank();
+
+  ln(clickable('[RETURN TO TERMINAL]', 'link', function() { navigate('/'); }), '  ', clickable('[ORACLE DIAGNOSTICS]', 'link', function() { navigate('/oracle/diagnostics'); }));
+  blank();
+
+  ln('Deleted data still ', secretLink('echoes in the lattice.', function() { discoveredSecrets.add('null-echo'); saveSecrets(); navigate('/lattice/membrane'); }));
+  blank();
+  ln('ORACLE deleted this memo and then ', secretLink('un-deleted it.', function() { discoveredSecrets.add('null-oracle'); saveSecrets(); navigate('/oracle'); }));
+  blank();
+
+  navFooter('/');
+};
+
+// ═══════════════════════════════════════════════════
+// NAVIGATION ENGINE
+// ═══════════════════════════════════════════════════
+
+function navigate(path) {
+  currentPath = path;
+  pagesVisited.add(path);
+  navHistory.push(path);
+
+  if (ROOMS[path]) {
+    ROOMS[path]();
+  } else {
+    clearScreen();
+    flash('#ff3333', 80);
+    heading1('PATH NOT FOUND: ' + path);
+    blank();
+    ln(span('dim', 'The requested path does not exist in this geometry. It may have existed before your observation collapsed it.'));
+    blank();
+    navFooter('/');
+  }
+
+  window.scrollTo(0, 0);
+}
+
+// ═══════════════════════════════════════════════════
+// BOOT SEQUENCE (fast — 3 seconds max)
+// ═══════════════════════════════════════════════════
+
+async function boot() {
+  phase = 1;
+  clearScreen();
+
+  ln(span('dim', 'OMI-TCP // TERMINAL ACCESS PROTOCOL v7.3.1'));
+  ln(span('dim', 'ORACLE PREDICTIVE SYSTEM \u2014 INITIALIZING'));
+  blank();
+  await sleep(400);
+
+  if (visits > 0) {
+    flash('#ff3333', 100);
+    ln(span('red', '\u26A0 RETURN VISITOR #' + (visits + 1) + ' \u2014 PATTERN LOGGED'));
+    await sleep(300);
+  }
+
+  var platform = 'UNKNOWN';
+  var tz = 'UNKNOWN';
+  try { platform = navigator.platform; } catch(e) {}
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch(e) {}
+
+  ln(span('dim', 'SCANNING: '), span('', platform + ' // ' + screen.width + 'x' + screen.height + ' // ' + tz));
+  ln(span('dim', 'FINGERPRINT: '), span('bright', Math.random().toString(36).substring(2, 14).toUpperCase()));
+  await sleep(400);
+
+  var connectLine = el('div', 'ln');
+  mainEl.appendChild(connectLine);
+  await typeInto(connectLine, 'CONNECTING TO LATTICE RELAY...', 15);
+  await sleep(300);
+
+  flash('#33ff66');
+  ln(span('bright', 'CONNECTED'));
+  await sleep(200);
+
+  ln(span('amber', 'TERMINAL READY.'));
+  await sleep(300);
+
+  phase = 2;
+  navigate('/');
+  phase = 3;
+}
+
+// ── Entry ──
+enterBtn.addEventListener('click', function() {
+  warnEl.classList.add('hidden');
+  setTimeout(boot, 200);
+});
+enterBtn.addEventListener('keydown', function(e) {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    warnEl.classList.add('hidden');
+    setTimeout(boot, 200);
+  }
+});
+
+// ── Tab switch detection (message in nav footer, not inline) ──
+document.addEventListener('visibilitychange', function() {
+  if (document.hidden && phase >= 3) {
+    tabMessage = 'YOU LOOKED AWAY. WE NOTICED.';
+  }
+  if (!document.hidden && tabMessage) {
+    var msg = document.getElementById('tab-msg');
+    if (msg) {
+      msg.textContent = tabMessage;
+      msg.classList.add('visible');
+      setTimeout(function() { msg.classList.remove('visible'); tabMessage = ''; }, 4000);
+    } else {
+      tabMessage = '';
+    }
+  }
+});
+</script>
+</body>
+</html>
